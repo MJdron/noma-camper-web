@@ -1,0 +1,468 @@
+# Panel de edición de la web de Noma Camper (Pages CMS: https://app.pagescms.org)
+# Cada apartado edita un archivo de la carpeta contenido/. Las fotos se guardan en img/.
+
+media:
+  input: img
+  output: /img
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: empresa
+    label: Empresa, contacto y redes
+    type: file
+    path: contenido/empresa.json
+    fields:
+      - name: nombre
+        label: Nombre de la empresa
+        type: string
+      - name: telefono
+        label: Teléfono (tal como se verá en la web)
+        type: string
+        description: "Ejemplo: 605 461 496"
+      - name: whatsapp
+        label: Número de WhatsApp
+        type: string
+        description: "Con el prefijo 34 delante y sin espacios. Ejemplo: 34605461496"
+      - name: email
+        label: Email de contacto
+        type: string
+        description: Si lo dejas vacío, no aparece en la web.
+      - name: direccion
+        label: Dirección
+        type: string
+      - name: cp_ciudad
+        label: Código postal y ciudad
+        type: string
+      - name: mapa
+        label: Enlace de Google Maps (botón Cómo llegar)
+        type: string
+      - name: resenas_google
+        label: Enlace para dejar opinión en Google
+        type: string
+      - name: descripcion_pie
+        label: Frase del pie de página
+        type: text
+      - name: instagram
+        label: Instagram
+        type: string
+      - name: tiktok
+        label: TikTok
+        type: string
+      - name: facebook
+        label: Facebook
+        type: string
+      - name: pinterest
+        label: Pinterest
+        type: string
+        description: Si dejas vacía una red, su icono desaparece de la web.
+
+  - name: portada
+    label: Portada y cierre
+    type: file
+    path: contenido/portada.json
+    fields:
+      - name: titulo
+        label: Título de la portada
+        type: string
+      - name: palabra_dorada
+        label: Palabra final en dorado
+        type: string
+      - name: subtitulo
+        label: Texto bajo el título
+        type: text
+      - name: boton_principal
+        label: Texto del botón dorado
+        type: string
+      - name: boton_secundario
+        label: Texto del segundo botón
+        type: string
+      - name: cierre_titulo
+        label: Título del bloque final
+        type: string
+      - name: cierre_texto
+        label: Texto del bloque final
+        type: text
+
+  - name: campanas
+    label: Campañas de temporada (franja naranja)
+    type: file
+    path: contenido/campanas.json
+    fields:
+      - name: campanas
+        label: Campañas
+        type: object
+        list: true
+        description: Se muestra la campaña que incluya el mes actual.
+        fields:
+          - name: meses
+            label: Meses en los que sale
+            type: select
+            options:
+              multiple: true
+              values:
+                - { value: ene, label: Enero }
+                - { value: feb, label: Febrero }
+                - { value: mar, label: Marzo }
+                - { value: abr, label: Abril }
+                - { value: may, label: Mayo }
+                - { value: jun, label: Junio }
+                - { value: jul, label: Julio }
+                - { value: ago, label: Agosto }
+                - { value: sep, label: Septiembre }
+                - { value: oct, label: Octubre }
+                - { value: nov, label: Noviembre }
+                - { value: dic, label: Diciembre }
+          - name: texto
+            label: Texto de la campaña
+            type: string
+          - name: enlace
+            label: Texto del enlace
+            type: string
+          - name: pack
+            label: Pack que se selecciona al pulsar
+            type: string
+            description: Escríbelo igual que el nombre del pack.
+
+  - name: problemas
+    label: Problemas habituales
+    type: file
+    path: contenido/problemas.json
+    fields:
+      - name: titulo
+        label: Título de la sección
+        type: string
+      - name: texto
+        label: Texto de la sección
+        type: text
+      - name: problemas
+        label: Tarjetas
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: Problema
+            type: string
+          - name: texto
+            label: Explicación
+            type: text
+          - name: pack
+            label: Pack al que lleva
+            type: string
+            description: Escríbelo igual que el nombre del pack.
+          - name: enlace
+            label: Texto del enlace
+            type: string
+
+  - name: packs
+    label: Packs y precios
+    type: file
+    path: contenido/packs.json
+    fields:
+      - name: titulo
+        label: Título de la sección
+        type: string
+      - name: texto
+        label: Texto de la sección
+        type: text
+      - name: packs
+        label: Packs
+        type: object
+        list: true
+        description: El orden de la lista es el orden en la web.
+        fields:
+          - name: nombre
+            label: Nombre del pack
+            type: string
+            required: true
+          - name: marcas
+            label: Marcas o subtítulo
+            type: string
+          - name: precio
+            label: Precio "desde" en euros
+            type: number
+            description: Solo el número, sin puntos ni €. Pon 0 para no mostrar precio.
+          - name: despues_del_precio
+            label: Texto detrás del precio
+            type: string
+            description: "Opcional, por ejemplo: montaje"
+          - name: etiqueta
+            label: Etiqueta destacada
+            type: string
+            description: "Opcional, por ejemplo: El más completo. Si la rellenas, el pack sale resaltado en dorado."
+          - name: imagen
+            label: Foto del pack
+            type: image
+            description: Opcional. Mejor en horizontal.
+          - name: incluye
+            label: Qué incluye
+            type: string
+            list: true
+      - name: tarifas
+        label: Tarifas bajo los packs
+        type: object
+        list: true
+        fields:
+          - name: texto
+            label: Concepto
+            type: string
+          - name: valor
+            label: Precio o valor
+            type: string
+      - name: nota
+        label: Nota bajo los precios
+        type: text
+
+  - name: servicios
+    label: Servicios
+    type: file
+    path: contenido/servicios.json
+    fields:
+      - name: titulo
+        label: Título de la sección
+        type: string
+      - name: texto
+        label: Texto de la sección
+        type: text
+      - name: servicios
+        label: Servicios
+        type: object
+        list: true
+        fields:
+          - name: icono
+            label: Icono
+            type: select
+            options:
+              values:
+                - { value: rayo, label: Rayo (electricidad) }
+                - { value: sol, label: Sol (solar) }
+                - { value: llama, label: Llama (calefacción) }
+                - { value: gota, label: Gota (agua y confort) }
+                - { value: llave, label: Llave (reparaciones) }
+                - { value: camion, label: Camión }
+          - name: titulo
+            label: Servicio
+            type: string
+          - name: texto
+            label: Descripción
+            type: text
+          - name: etiquetas
+            label: Etiquetas
+            type: string
+            list: true
+
+  - name: recorrido
+    label: Recorrido animado de la autocaravana
+    type: file
+    path: contenido/recorrido.json
+    fields:
+      - name: pasos
+        label: Pasos (8, en este orden fijo)
+        type: object
+        list:
+          min: 8
+          max: 8
+        description: Cada paso va unido a una pieza del dibujo. Cambia los textos, pero no el orden.
+        fields:
+          - name: pieza
+            label: Pieza del dibujo
+            type: string
+            readonly: true
+          - name: titulo
+            label: Título
+            type: string
+          - name: texto
+            label: Texto
+            type: text
+          - name: precio
+            label: Línea de precio en dorado
+            type: string
+
+  - name: trabajos
+    label: Trabajos y fotos
+    type: file
+    path: contenido/trabajos.json
+    fields:
+      - name: titulo
+        label: Título del antes y después
+        type: string
+      - name: texto
+        label: Texto del antes y después
+        type: text
+      - name: puntos
+        label: Puntos con check
+        type: string
+        list: true
+      - name: foto_antes
+        label: Foto ANTES
+        type: image
+        description: Sube las dos (antes y después) para cambiar el dibujo por tus fotos. Mismo encuadre y en horizontal.
+      - name: foto_despues
+        label: Foto DESPUÉS
+        type: image
+      - name: pie
+        label: Texto bajo el antes y después
+        type: string
+        description: Las palabras Instagram, TikTok, Facebook y Pinterest se convierten solas en enlaces.
+      - name: galeria_titulo
+        label: Título de la galería
+        type: string
+      - name: galeria
+        label: Galería de trabajos
+        type: object
+        list: true
+        description: La galería aparece en la web en cuanto añades la primera foto.
+        fields:
+          - name: foto
+            label: Foto
+            type: image
+            required: true
+          - name: titulo
+            label: Título
+            type: string
+          - name: texto
+            label: Descripción corta
+            type: string
+
+  - name: marcas
+    label: Marcas
+    type: file
+    path: contenido/marcas.json
+    fields:
+      - name: titulo
+        label: Título de la sección
+        type: string
+      - name: texto
+        label: Texto de la sección
+        type: text
+      - name: marcas
+        label: Marcas
+        type: object
+        list: true
+        fields:
+          - name: nombre
+            label: Marca
+            type: string
+          - name: uso
+            label: Para qué
+            type: string
+      - name: ventajas
+        label: Bloques de explicación
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: Título
+            type: string
+          - name: texto
+            label: Texto
+            type: text
+
+  - name: zona
+    label: Zona de servicio
+    type: file
+    path: contenido/zona.json
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: texto
+        label: Texto
+        type: text
+      - name: ciudades
+        label: Ciudades
+        type: object
+        list: true
+        fields:
+          - name: ciudad
+            label: Ciudad
+            type: string
+          - name: km
+            label: Kilómetros
+            type: number
+          - name: tiempo
+            label: Tiempo en coche
+            type: string
+
+  - name: faq
+    label: Preguntas frecuentes
+    type: file
+    path: contenido/faq.json
+    fields:
+      - name: preguntas
+        label: Preguntas
+        type: object
+        list: true
+        description: Las 7 primeras también salen en el asistente de chat.
+        fields:
+          - name: pregunta
+            label: Pregunta
+            type: string
+          - name: respuesta
+            label: Respuesta
+            type: text
+
+  - name: trail
+    label: NÖMA Trail
+    type: file
+    path: contenido/trail.json
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: texto
+        label: Texto
+        type: text
+      - name: imagen
+        label: Imagen
+        type: image
+      - name: pie
+        label: Pie de la imagen
+        type: string
+      - name: boton
+        label: Texto del botón
+        type: string
+      - name: puntos
+        label: Características
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: En negrita
+            type: string
+          - name: texto
+            label: Resto de la frase
+            type: string
+
+  - name: calculadora
+    label: Precios de la calculadora solar
+    type: file
+    path: contenido/calculadora.json
+    fields:
+      - name: baterias
+        label: Baterías
+        type: object
+        list: true
+        fields:
+          - name: ah
+            label: Capacidad (Ah)
+            type: number
+          - name: nombre
+            label: Nombre que se muestra
+            type: string
+          - name: precio
+            label: Precio (€)
+            type: number
+      - { name: precio_placa_200w, label: Placa solar 200 W (€), type: number }
+      - { name: precio_mppt_100_30, label: Regulador SmartSolar MPPT 100/30 (€), type: number }
+      - { name: precio_mppt_100_50, label: Regulador SmartSolar MPPT 100/50 (€), type: number }
+      - { name: precio_orion_18, label: Orion-Tr Smart 12/12-18 (€), type: number }
+      - { name: precio_orion_30, label: Orion-Tr Smart 12/12-30 (€), type: number }
+      - { name: precio_smartshunt, label: SmartShunt (€), type: number }
+      - { name: precio_phoenix_500, label: Inversor Phoenix 12/500 (€), type: number }
+      - { name: precio_multiplus_3000, label: MultiPlus-II 12/3000 (€), type: number }
+      - { name: material_extra_porcentaje, label: Cableado y protecciones (% sobre material), type: number }
+      - { name: mano_obra_base, label: Mano de obra fija (€), type: number }
+      - { name: mano_obra_por_equipo, label: Mano de obra por cada equipo (€), type: number }
