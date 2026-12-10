@@ -298,6 +298,8 @@ html.intro .htop>h1{animation-delay:2.1s}html.intro .htop>div{animation-delay:2.
 <style>
 .packs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .pack{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.pack.hl{animation:hl 2.4s ease}
+@keyframes hl{0%,55%{box-shadow:0 0 0 3px var(--gold),0 18px 40px -18px rgba(214,180,126,.7)}100%{box-shadow:0 0 0 0 transparent}}
 .pack.top3{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
 .pack .flag{position:absolute;top:-12px;left:20px;background:var(--gold);color:#14100a;font-size:13px;font-weight:600;padding:3px 12px;border-radius:999px}
 .pack h3{font-size:21px;font-weight:500}
@@ -742,7 +744,7 @@ const FORMS_ON=/netlify\.app$|nomacamper\./.test(location.hostname);
 const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 const SEASONS=L((D.campanas||{}).campanas).map(c=>({m:L(c.meses).map(x=>MES.indexOf(String(x).slice(0,3).toLowerCase())),t:c.texto||'',p:c.pack||'',l:c.enlace||''}));
 const se=SEASONS.find(s=>s.m.includes(new Date().getMonth()));
-if(se&&se.t)$('season').innerHTML=`${esc(se.t)} ${se.l?`<a href="#presupuesto" data-pack="${esc(se.p)}">${esc(se.l)}</a>`:''}`;else $('season').remove();
+if(se&&se.t)$('season').innerHTML=`${esc(se.t)} ${se.l?`<a href="#packs" data-pack="${esc(se.p)}">${esc(se.l)}</a>`:''}`;else $('season').remove();
 
 /* Leyenda del corte */
 const PARTS=[
@@ -907,7 +909,7 @@ goPack=pk=>{if(!pk)return;
  if(pk==='Información sobre NÖMA Trail'&&!st.desc)st.desc='Me gustaría recibir novedades sobre la autocaravana NÖMA Trail.';
  st.srv=pk;st.step=st.veh?3:1;save();FIELDS.forEach(k=>$('w-'+k).value=st[k]||'');drawTiles();show()};
 document.addEventListener('click',e=>{const a=e.target.closest('[data-pack]');if(!a)return;
- if(a.getAttribute('href')==='#packs'){const card=[...document.querySelectorAll('.pack h3')].find(h=>h.textContent===a.dataset.pack);if(card){e.preventDefault();e.stopPropagation();scrollToEl(card.closest('.pack'),'center')}return}
+ if(a.getAttribute('href')==='#packs'){const card=[...document.querySelectorAll('.pack h3')].find(h=>h.textContent===a.dataset.pack);if(card){e.preventDefault();e.stopPropagation();const pk=card.closest('.pack');scrollToEl(pk,'center');pk.classList.remove('hl');void pk.offsetWidth;pk.classList.add('hl')}return}
  goPack(a.dataset.pack)});
 $('calc-go').addEventListener('click',()=>{if(!summary)return;st.desc=summary;goPack('Instalación a medida')});
 $('yr').textContent=new Date().getFullYear();
