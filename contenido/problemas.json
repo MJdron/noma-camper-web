@@ -1,0 +1,30 @@
+{
+  "titulo": "¿Te suena alguno de estos problemas?",
+  "texto": "Son los motivos por los que más nos visitan. Todos tienen solución, y normalmente en uno o dos días de taller.",
+  "problemas": [
+    {
+      "titulo": "Mi batería no aguanta ni una noche",
+      "texto": "Las baterías de plomo pierden capacidad con los años. Una de litio Redodo te da el doble de energía útil con la mitad de peso.",
+      "pack": "Pack Litio",
+      "enlace": "Ver Pack Litio"
+    },
+    {
+      "titulo": "Quiero acampar sin depender del camping",
+      "texto": "Placas solares, litio e inversor Victron para usar la nevera, el portátil o la cafetera días enteros sin enchufe.",
+      "pack": "Pack Autonomía Total",
+      "enlace": "Ver Pack Autonomía Total"
+    },
+    {
+      "titulo": "Paso frío en invierno",
+      "texto": "Una calefacción Webasto diésel tira del depósito del vehículo y calienta la vivienda en minutos, sin bombonas.",
+      "pack": "Calefacción Webasto",
+      "enlace": "Ver calefacción Webasto"
+    },
+    {
+      "titulo": "Algo ha dejado de funcionar",
+      "texto": "Luces, bomba de agua, cargador, cerraduras, filtraciones… Diagnosticamos la avería y te damos precio antes de repararla.",
+      "pack": "Diagnóstico y reparación",
+      "enlace": "Ver diagnóstico y reparación"
+    }
+  ]
+}

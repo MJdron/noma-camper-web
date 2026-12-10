@@ -1,0 +1,48 @@
+{
+  "titulo": "Instalamos marcas en las que confiamos",
+  "texto": "Material original con garantía oficial del fabricante. Si un equipo falla, sabemos a quién llamar y tú no te quedas tirado.",
+  "marcas": [
+    {
+      "nombre": "Victron Energy",
+      "uso": "Sistema eléctrico"
+    },
+    {
+      "nombre": "Redodo",
+      "uso": "Baterías de litio"
+    },
+    {
+      "nombre": "Webasto",
+      "uso": "Calefacción"
+    },
+    {
+      "nombre": "Truma",
+      "uso": "Agua caliente"
+    },
+    {
+      "nombre": "Dometic",
+      "uso": "Neveras y claraboyas"
+    },
+    {
+      "nombre": "Fiamma",
+      "uso": "Toldos y accesorios"
+    },
+    {
+      "nombre": "Thule",
+      "uso": "Portabicis"
+    }
+  ],
+  "ventajas": [
+    {
+      "titulo": "Por qué todo Victron",
+      "texto": "Inversores, cargadores, reguladores y monitores del mismo fabricante hablan entre sí. Ves y ajustas toda la instalación desde la app VictronConnect y, con un Cerbo GX, también a distancia."
+    },
+    {
+      "titulo": "Litio Redodo LiFePO4",
+      "texto": "Química de litio-ferrofosfato, la más segura para vivienda, con BMS de protección integrado, miles de ciclos de carga y aproximadamente la mitad de peso que el plomo."
+    },
+    {
+      "titulo": "Confort Webasto y Truma",
+      "texto": "Calefacción estacionaria diésel Webasto y agua caliente Truma: los equipos que montan los grandes fabricantes de autocaravanas, con recambios en toda Europa."
+    }
+  ]
+}

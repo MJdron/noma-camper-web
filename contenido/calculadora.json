@@ -1,0 +1,40 @@
+{
+  "baterias": [
+    {
+      "ah": 100,
+      "nombre": "Redodo LiFePO4 12 V 100 Ah",
+      "precio": 340
+    },
+    {
+      "ah": 200,
+      "nombre": "Redodo LiFePO4 12 V 200 Ah",
+      "precio": 620
+    },
+    {
+      "ah": 300,
+      "nombre": "Redodo LiFePO4 12 V 300 Ah",
+      "precio": 890
+    },
+    {
+      "ah": 400,
+      "nombre": "2 × Redodo LiFePO4 12 V 200 Ah",
+      "precio": 1240
+    },
+    {
+      "ah": 600,
+      "nombre": "2 × Redodo LiFePO4 12 V 300 Ah",
+      "precio": 1780
+    }
+  ],
+  "precio_placa_200w": 160,
+  "precio_mppt_100_30": 170,
+  "precio_mppt_100_50": 260,
+  "precio_orion_18": 210,
+  "precio_orion_30": 260,
+  "precio_smartshunt": 140,
+  "precio_phoenix_500": 290,
+  "precio_multiplus_3000": 1290,
+  "material_extra_porcentaje": 12,
+  "mano_obra_base": 280,
+  "mano_obra_por_equipo": 90
+}

@@ -1,0 +1,36 @@
+{
+  "preguntas": [
+    {
+      "pregunta": "¿Qué marcas instaláis?",
+      "respuesta": "Todo el sistema eléctrico es Victron Energy. Las baterías de litio son Redodo LiFePO4, la calefacción Webasto y el agua caliente Truma. Para accesorios trabajamos con Dometic, Fiamma y Thule."
+    },
+    {
+      "pregunta": "¿Puedo cargar la batería de litio con el alternador?",
+      "respuesta": "Sí, con un cargador Victron Orion DC-DC. Es imprescindible en vehículos con alternador inteligente (la mayoría desde la norma Euro 6) para proteger alternador y batería."
+    },
+    {
+      "pregunta": "¿Puedo ver el estado de mi batería desde el móvil?",
+      "respuesta": "Sí. Con el SmartShunt lo ves por Bluetooth en la app VictronConnect, y con un Cerbo GX también a distancia desde el portal VRM de Victron."
+    },
+    {
+      "pregunta": "¿Trabajáis solo con autocaravanas?",
+      "respuesta": "No. Trabajamos con autocaravanas, campers, caravanas, camiones y vehículos con carrocería especial."
+    },
+    {
+      "pregunta": "¿Tengo que pasar la ITV después de una instalación?",
+      "respuesta": "Depende del trabajo. Algunas reformas deben legalizarse y otras no; te lo indicamos antes de presupuestar para que no haya sorpresas."
+    },
+    {
+      "pregunta": "¿Cuánto tarda una instalación?",
+      "respuesta": "Un pack de litio o solar suele hacerse en uno o dos días. Al darte el presupuesto te confirmamos la fecha de entrada y de entrega."
+    },
+    {
+      "pregunta": "¿Los precios de los packs incluyen instalación?",
+      "respuesta": "Sí, incluyen material e instalación. El precio final depende del vehículo y de lo que ya tenga instalado, y te lo damos cerrado antes de empezar."
+    },
+    {
+      "pregunta": "¿Cuándo saldrá la autocaravana NÖMA Trail?",
+      "respuesta": "Está en fase de prototipo. Déjanos tus datos y te avisaremos en cuanto haya novedades."
+    }
+  ]
+}

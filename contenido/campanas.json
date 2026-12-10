@@ -1,0 +1,44 @@
+{
+  "campanas": [
+    {
+      "meses": [
+        "dic",
+        "ene",
+        "feb"
+      ],
+      "texto": "Campaña de invierno: instala calefacción Webasto y viaja calentito.",
+      "pack": "Calefacción Webasto",
+      "enlace": "Ver pack desde 1.590 €"
+    },
+    {
+      "meses": [
+        "mar",
+        "abr",
+        "may",
+        "jun"
+      ],
+      "texto": "Primavera: revisamos tu autocaravana antes de la temporada de viajes.",
+      "pack": "Revisión antes del viaje",
+      "enlace": "Revisión desde 89 €"
+    },
+    {
+      "meses": [
+        "jul",
+        "ago",
+        "sep"
+      ],
+      "texto": "Verano sin enchufe: placas solares Victron para tu camper.",
+      "pack": "Pack Solar",
+      "enlace": "Ver pack desde 890 €"
+    },
+    {
+      "meses": [
+        "oct",
+        "nov"
+      ],
+      "texto": "Otoño: cambia a litio y llega al invierno con energía de sobra.",
+      "pack": "Pack Litio",
+      "enlace": "Ver pack desde 1.290 €"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "titulo": "Packs con precio cerrado de partida",
+  "texto": "Material de primeras marcas e instalación incluidos. Elige uno y te confirmamos el precio exacto para tu vehículo.",
+  "packs": [
+    {
+      "nombre": "Pack Litio",
+      "marcas": "Redodo + Victron",
+      "precio": 1290,
+      "despues_del_precio": "",
+      "etiqueta": "",
+      "incluye": [
+        "Batería Redodo LiFePO4 12 V 200 Ah",
+        "Cargador Victron Orion-Tr Smart 12/12-30 desde el alternador",
+        "Monitor de batería Victron SmartShunt en tu móvil",
+        "Fusibles, cableado y protecciones",
+        "Instalación y configuración"
+      ],
+      "imagen": ""
+    },
+    {
+      "nombre": "Pack Solar",
+      "marcas": "Victron SmartSolar",
+      "precio": 890,
+      "despues_del_precio": "",
+      "etiqueta": "",
+      "incluye": [
+        "2 placas solares de 200 W",
+        "Regulador Victron SmartSolar MPPT 100/30",
+        "Soportes y pasacables estanco",
+        "Instalación y configuración"
+      ],
+      "imagen": ""
+    },
+    {
+      "nombre": "Pack Autonomía Total",
+      "marcas": "Todo Victron + Redodo",
+      "precio": 4490,
+      "despues_del_precio": "",
+      "etiqueta": "El más completo",
+      "incluye": [
+        "Batería Redodo LiFePO4 12 V 300 Ah",
+        "400 W de placas + SmartSolar MPPT 100/50",
+        "Inversor-cargador Victron MultiPlus-II 12/3000",
+        "Orion-Tr Smart 12/12-30 y SmartShunt",
+        "Cerbo GX con pantalla y acceso remoto",
+        "Cuadro eléctrico completo"
+      ],
+      "imagen": ""
+    },
+    {
+      "nombre": "Calefacción Webasto",
+      "marcas": "Air Top 2000 STC",
+      "precio": 1590,
+      "despues_del_precio": "",
+      "etiqueta": "",
+      "incluye": [
+        "Calefacción diésel Webasto Air Top 2000 STC",
+        "Toma de combustible del depósito del vehículo",
+        "Mando con termostato",
+        "Salida de aire, escape y toma exterior",
+        "Instalación y prueba"
+      ],
+      "imagen": ""
+    },
+    {
+      "nombre": "Agua caliente Truma",
+      "marcas": "Therme o Combi",
+      "precio": 890,
+      "despues_del_precio": "",
+      "etiqueta": "",
+      "incluye": [
+        "Calentador Truma Therme o Truma Combi",
+        "Conexión al circuito de agua",
+        "Conexión eléctrica y protecciones",
+        "Instalación y prueba de estanqueidad"
+      ],
+      "imagen": ""
+    },
+    {
+      "nombre": "Revisión antes del viaje",
+      "marcas": "Puesta a punto",
+      "precio": 89,
+      "despues_del_precio": "",
+      "etiqueta": "",
+      "incluye": [
+        "Sistema eléctrico y estado de baterías",
+        "Bomba, depósitos y circuito de agua",
+        "Iluminación, cierres y ventanas",
+        "Control de humedad en paredes",
+        "Informe con fotos"
+      ],
+      "imagen": ""
+    },
+    {
+      "nombre": "Diagnóstico y reparación",
+      "marcas": "Averías en general",
+      "precio": 45,
+      "despues_del_precio": "",
+      "etiqueta": "",
+      "incluye": [
+        "Diagnóstico eléctrico y electrónico",
+        "Bombas, cargadores, luces y cerraduras",
+        "Filtraciones y pequeñas reparaciones",
+        "Precio cerrado antes de reparar"
+      ],
+      "imagen": ""
+    },
+    {
+      "nombre": "Equipamiento y accesorios",
+      "marcas": "Dometic, Fiamma, Thule",
+      "precio": 149,
+      "despues_del_precio": "montaje",
+      "etiqueta": "",
+      "incluye": [
+        "Toldos Fiamma y claraboyas Dometic",
+        "Portabicis Thule",
+        "Cámaras de marcha atrás",
+        "Ventiladores y mosquiteras"
+      ],
+      "imagen": ""
+    }
+  ],
+  "tarifas": [
+    {
+      "texto": "Mano de obra de taller",
+      "valor": "45 €/h"
+    },
+    {
+      "texto": "Diagnóstico de averías",
+      "valor": "desde 45 €"
+    },
+    {
+      "texto": "Revisión antes del viaje",
+      "valor": "desde 89 €"
+    },
+    {
+      "texto": "Presupuesto",
+      "valor": "sin compromiso"
+    }
+  ],
+  "nota": "Precios orientativos de demostración, IVA incluido. El precio final depende del vehículo y de la instalación existente."
+}

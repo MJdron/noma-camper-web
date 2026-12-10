@@ -1,0 +1,8 @@
+# Web estática: Netlify publica la carpeta tal cual, sin compilar nada.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/contenido/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

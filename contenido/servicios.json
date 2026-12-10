@@ -1,0 +1,72 @@
+{
+  "titulo": "Instalaciones y reparaciones para todo el vehículo",
+  "texto": "Autocaravanas, campers, caravanas, camiones y vehículos con carrocería especial. Todo el sistema eléctrico que montamos es Victron.",
+  "servicios": [
+    {
+      "icono": "rayo",
+      "titulo": "Sistemas eléctricos Victron",
+      "texto": "Instalación completa o mejora de la parte eléctrica, de 12 V a 230 V, con equipos Victron y baterías de litio Redodo.",
+      "etiquetas": [
+        "MultiPlus-II",
+        "Orion DC-DC",
+        "SmartShunt",
+        "Cerbo GX",
+        "Cuadros y protecciones"
+      ]
+    },
+    {
+      "icono": "sol",
+      "titulo": "Energía solar",
+      "texto": "Placas rígidas o flexibles con regulador Victron SmartSolar MPPT y seguimiento de la producción desde el móvil.",
+      "etiquetas": [
+        "Placas solares",
+        "SmartSolar MPPT",
+        "Tomas exteriores"
+      ]
+    },
+    {
+      "icono": "llama",
+      "titulo": "Calefacción y agua caliente",
+      "texto": "Calefacción estacionaria diésel Webasto y calentadores Truma, instalados y puestos en marcha.",
+      "etiquetas": [
+        "Webasto Air Top",
+        "Truma Therme",
+        "Truma Combi",
+        "Mantenimiento"
+      ]
+    },
+    {
+      "icono": "gota",
+      "titulo": "Equipamiento y confort",
+      "texto": "Montaje del equipamiento que hace más cómodo cada viaje.",
+      "etiquetas": [
+        "Neveras Dometic",
+        "Claraboyas",
+        "Toldos Fiamma",
+        "Portabicis Thule",
+        "Bombas de agua"
+      ]
+    },
+    {
+      "icono": "llave",
+      "titulo": "Reparaciones",
+      "texto": "Diagnóstico y reparación de averías en la vivienda, la instalación eléctrica y el equipamiento.",
+      "etiquetas": [
+        "Averías eléctricas",
+        "Cerraduras y ventanas",
+        "Filtraciones",
+        "Puesta a punto"
+      ]
+    },
+    {
+      "icono": "camion",
+      "titulo": "Camiones y vehículo industrial",
+      "texto": "Electricidad auxiliar, iluminación y equipamiento para camiones y carrocerías especiales, en 12 y 24 V.",
+      "etiquetas": [
+        "Iluminación de trabajo",
+        "Equipos 24 V",
+        "Inversores Victron"
+      ]
+    }
+  ]
+}

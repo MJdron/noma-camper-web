@@ -1,0 +1,21 @@
+{
+  "titulo": "NÖMA Trail: nuestra primera autocaravana",
+  "texto": "Todo lo que aprendemos instalando y reparando va directo a la autocaravana que estamos desarrollando: compacta, preparada para salir del asfalto y diseñada en Puente Genil.",
+  "imagen": "img/noma-trail.webp",
+  "pie": "Imagen de prototipo. El diseño final puede variar.",
+  "boton": "Quiero recibir novedades",
+  "puntos": [
+    {
+      "titulo": "Versión 4×4 Trail",
+      "texto": "con neumáticos todoterreno para llegar más lejos."
+    },
+    {
+      "titulo": "Energía Victron y litio",
+      "texto": "de serie, con la misma filosofía de instalación que aplicamos a nuestros clientes."
+    },
+    {
+      "titulo": "Célula aerodinámica",
+      "texto": "con frontal integrado y gran claraboya sobre la cabina."
+    }
+  ]
+}

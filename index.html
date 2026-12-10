@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noma Camper</title>
+<meta name="claude:search" content="Web corporativa de Noma Camper, taller de autocaravanas y campers en Puente Genil. Muestra instalaciones eléctricas Victron, baterías de litio Redodo, calefacción Webasto y agua caliente Truma, packs con precios orientativos, una calculadora solar con presupuesto estimado, un asistente de presupuesto paso a paso, un asistente de chat con citas y dudas que abre WhatsApp, el prototipo de autocaravana NÖMA Trail y enlaces a sus redes sociales, con un recorrido animado por la instalación que se reproduce solo en bucle. Estética azul noche con dorado, como el catálogo de una marca de vehículos premium.">
+<meta name="description" content="Noma Camper, taller de autocaravanas y campers en Puente Genil (Córdoba). Instalaciones eléctricas Victron, baterías de litio Redodo, calefacción Webasto, agua caliente Truma, placas solares y reparaciones. Pide presupuesto en 1 minuto.">
+<meta property="og:title" content="Noma Camper · Instalaciones y reparaciones para autocaravanas">
+<meta property="og:description" content="Victron, Redodo, Webasto y Truma instalados en Puente Genil. Packs con precio orientativo y presupuesto por WhatsApp.">
+<meta property="og:image" content="https://noma-camper.netlify.app/img/prototipo.jpg">
+<meta property="og:url" content="https://noma-camper.netlify.app/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://noma-camper.netlify.app/">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"Noma Camper","description":"Taller de autocaravanas, campers y vehículos vivienda: instalaciones eléctricas Victron, baterías de litio, calefacción Webasto, agua caliente Truma, placas solares y reparaciones.","priceRange":"€€","url":"https://noma-camper.netlify.app/","telephone":"+34605461496","image":"https://noma-camper.netlify.app/img/prototipo.jpg","address":{"@type":"PostalAddress","streetAddress":"Calle Panaderos, 9, Pol. Ind. Huerto del Francés","postalCode":"14500","addressLocality":"Puente Genil","addressRegion":"Córdoba","addressCountry":"ES"},"sameAs":["https://www.instagram.com/nomacampers/","https://www.tiktok.com/@noma.camper","https://www.facebook.com/profile.php?id=61574040239952","https://es.pinterest.com/nmacamper/"],"areaServed":["Puente Genil","Córdoba","Málaga","Sevilla","Granada","Jaén"]}</script>
+<style>
+/* VOICE  occasion: a premium motorhome workshop's showroom site, confident and clear
+   IDEA   the brochure of a motorhome maker: night-blue showroom, brushed-gold badges, silver bodywork, Victron-blue equipment
+   PICTURE a cutaway camper showing the installation (solar, lithium, Victron, Webasto, Truma) with live energy flowing
+   COLOUR navy #0b1626 ground (logo), brushed gold, bodywork silver, trail orange accent, Victron blue only on equipment
+   TYPE   Jost light for headlines, Jost regular for text
+   LAYOUT title across the top, cutaway full width beneath with its legend; phone: title, cutaway, buttons */
+:root{color-scheme:light dark;--navy:#0b1626;--navy2:#13223a;--gold:#d6b47e;--goldk:light-dark(#8a6630,#d6b47e);--silver:#c9cdd3;--orange:#e0782f;--vic:#1f6fb8;--wa:#1faf55;--paper:light-dark(#f2f3f5,#0f1b2d);--card:light-dark(#ffffff,#16253b);--ink:light-dark(#121a26,#e8ebf0);--soft:light-dark(#4d5866,#a9b3c1);--line:light-dark(#d9dde3,#24364f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Jost,"Avenir Next",Futura,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:400;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px)}
+.lead{color:var(--soft);max-width:62ch;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#14100a;font:500 16px Jost,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:#e7cb9c}
+.btn.ghost{background:transparent;color:var(--goldk);border-color:var(--goldk)}
+.btn.ghost:hover{background:rgba(214,180,126,.12)}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
+.btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.dark{background:var(--navy);color:#e8ebf0;--soft:#a9b3c1;--line:#24364f;--goldk:#d6b47e;--card:#16253b;--ink:#e8ebf0}
+.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 64px;align-items:end;margin-bottom:36px}
+.shead .lead{margin:0}
+.demo{font-size:13.5px;color:var(--soft);margin:14px 0 0}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid currentColor;color:var(--goldk);transition:background .2s,color .2s}
+.soc a:hover{background:var(--gold);color:#14100a;border-color:var(--gold)}
+.soc svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.rv{opacity:0;translate:0 28px;transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;translate:0 0}
+.tilt{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s ease,border-color .2s;background-image:radial-gradient(420px circle at var(--gx,50%) var(--gy,-30%),color-mix(in srgb,var(--gold) var(--ga,0%),transparent),transparent 60%)}
+.btn{transition:background .2s,color .2s,translate .25s ease}
+@keyframes rise{from{opacity:0;translate:0 34px}to{opacity:1;translate:0 0}}
+@keyframes shine{to{background-position:-200% 0}}
+@media(max-width:760px){.shead{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<script>try{if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!sessionStorage.getItem('noma-intro'))document.documentElement.classList.add('intro')}catch(e){}</script>
+<style>
+#intro{display:none}
+html.intro #intro{display:grid;place-items:center;position:fixed;inset:0;z-index:100;background:#0b1626;animation:introOut .6s ease 2s forwards;cursor:pointer}
+#intro svg{width:min(300px,70vw);overflow:visible}
+#intro path{fill:none;stroke:#d6b47e;stroke-width:2;stroke-linejoin:round;stroke-dasharray:600;stroke-dashoffset:600;animation:draw 1.3s cubic-bezier(.6,0,.2,1) forwards}
+#intro path:nth-child(2){animation-delay:.25s}#intro path:nth-child(3){animation-delay:.45s}#intro path:nth-child(4){animation-delay:.55s}
+#intro .w{font:300 46px Jost,sans-serif;letter-spacing:.32em;fill:#d6b47e;opacity:0;animation:fadeIn .7s ease .9s forwards}
+#intro .s{font:400 11px Jost,sans-serif;letter-spacing:.6em;fill:#a9b3c1;opacity:0;animation:fadeIn .7s ease 1.15s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadeIn{to{opacity:1}}
+@keyframes introOut{to{opacity:0;visibility:hidden}}
+</style>
+<div id="intro" aria-hidden="true"><svg viewBox="0 0 300 220"><g><path d="M30 130 140 18 236 130Z"/><path d="M62 112C112 86 176 92 232 128"/><path d="M206 52 266 132 250 132Z"/><path d="M248 84 292 144 280 144Z"/></g><text class="w" x="150" y="190" text-anchor="middle">NÖMA</text><text class="s" x="150" y="214" text-anchor="middle">MOTOR HOME</text></svg></div>
+
+<style>
+.top{transition:transform .4s ease;position:sticky;top:0;z-index:30;background:rgba(11,22,38,.95);backdrop-filter:blur(10px);border-bottom:1px solid #1f3049;color:#e8ebf0}
+.top .in{display:flex;align-items:center;gap:26px;padding:10px max(5vw,16px)}
+.brand img{height:46px;width:auto}
+.nav{display:flex;gap:24px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none;color:#c8d0db;padding:10px 0;white-space:nowrap}
+.nav a:hover{color:var(--gold)}
+.top .btn{min-height:42px;padding:0 18px;font-size:15px}
+.top.hide{transform:translateY(-100%)}
+.pbar{position:absolute;left:0;bottom:-2px;height:2px;width:100%;background:linear-gradient(90deg,var(--gold),var(--orange));transform-origin:0 50%;transform:scaleX(0)}
+.season{background:var(--orange);color:#1a0d03;font-size:15px;text-align:center;padding:9px 16px;line-height:1.4}
+.season a{font-weight:600;white-space:nowrap}
+@media(max-width:980px){.nav{display:none}.top .btn{margin-left:auto}}
+</style>
+<header class="top">
+  <div class="in">
+    <a class="brand" href="#inicio" aria-label="Noma Camper, inicio"><img src="img/logo.webp" alt="NÖMA Motor Home" width="665" height="479"></a>
+    <nav class="nav" aria-label="Principal"><a href="#packs">Packs y precios</a><a href="#servicios">Servicios</a><a href="#calculadora">Calculadora solar</a><a href="#marcas">Marcas</a><a href="#trail">NÖMA Trail</a><a href="#taller">El taller</a></nav>
+    <a class="btn" href="#presupuesto">Pedir presupuesto</a>
+  </div>
+  <div class="season" id="season"></div>
+  <div class="pbar" id="pbar"></div>
+</header>
+
+<style>
+.hero{padding-bottom:clamp(36px,5vw,64px)}
+.htop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end}
+.hero h1{font-size:clamp(36px,5vw,60px);font-weight:300}
+.hero h1 b{font-weight:500;color:var(--gold);background:linear-gradient(100deg,#d6b47e 30%,#fff1d2 45%,#d6b47e 60%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 7s linear infinite}
+.htop>h1{animation:rise 1s cubic-bezier(.2,.7,.2,1) .1s both}.htop>div{animation:rise 1s cubic-bezier(.2,.7,.2,1) .3s both}.hero .cut{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) .5s both}
+html.intro .htop>h1{animation-delay:2.1s}html.intro .htop>div{animation-delay:2.3s}html.intro .hero .cut{animation-delay:2.5s}
+.hero .lead{margin:0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.cut{margin:clamp(24px,4vw,44px) 0 0;background:linear-gradient(180deg,#0e1c31,#13223a);border:1px solid #24364f;border-radius:24px;overflow:hidden}
+.cut svg{display:block;width:100%;height:auto}
+.cut .flow{stroke-dasharray:10 12;animation:fl 1.2s linear infinite}
+@keyframes fl{to{stroke-dashoffset:-22}}
+.legend{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid #24364f}
+.legend a{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:14px 16px;text-decoration:none;border-left:1px solid #24364f;font-size:14.5px;line-height:1.3;color:#c8d0db}
+.legend a:first-child{border-left:0}
+.legend a:hover{background:#182a45}
+.legend i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#14100a;display:grid;place-items:center;font-weight:600;font-size:15px}
+.legend b{display:block;color:#fff;font-weight:500;font-size:15.5px}
+@media(max-width:1000px){.legend{grid-template-columns:repeat(3,minmax(0,1fr))}.legend a:nth-child(4){border-left:0}.legend a:nth-child(n+4){border-top:1px solid #24364f}}
+@media(max-width:860px){.htop{grid-template-columns:1fr}}
+@media(max-width:600px){.legend{grid-template-columns:repeat(2,minmax(0,1fr))}.legend a{border-left:0;border-top:1px solid #24364f}.legend a:nth-child(-n+2){border-top:0}.legend a:nth-child(even){border-left:1px solid #24364f}}
+</style>
+<section class="band dark hero" id="inicio"><div class="wrap">
+  <div class="htop">
+    <h1 id="p-titulo">Más autonomía y menos averías para tu <b>autocaravana</b></h1>
+    <div>
+      <p class="lead" id="p-sub">Instalaciones eléctricas Victron, baterías de litio Redodo, calefacción Webasto y agua caliente Truma. Montadas, configuradas y reparadas en nuestro taller de Puente Genil, para autocaravanas, campers y camiones.</p>
+      <div class="ctas"><a class="btn" id="p-b1" href="#presupuesto">Presupuesto en 1 minuto</a><a class="btn ghost" id="p-b2" href="#packs">Ver packs y precios</a></div>
+    </div>
+  </div>
+  <figure class="cut">
+    <svg id="cutsvg" viewBox="0 0 1200 430" role="img" aria-label="Autocaravana en corte con placas solares, batería de litio, equipos Victron, calefacción Webasto, calentador Truma y claraboya">
+      <defs>
+        <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e6ea"/><stop offset="1" stop-color="#9ca3ad"/></linearGradient>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c4466"/><stop offset="1" stop-color="#0d1828"/></linearGradient>
+        <linearGradient id="pv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a2f52"/><stop offset="1" stop-color="#2b4a7a"/></linearGradient>
+        <radialGradient id="sun"><stop offset="0" stop-color="#ffd58a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd58a" stop-opacity="0"/></radialGradient>
+        <radialGradient id="led"><stop offset="0" stop-color="#fff2cf" stop-opacity=".55"/><stop offset="1" stop-color="#fff2cf" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle cx="120" cy="70" r="120" fill="url(#sun)"/><circle cx="120" cy="70" r="26" fill="#ffd58a"/>
+      <g fill="#1a2b45"><path d="M520 380 760 150 1000 380z"/><path d="M820 380 980 210 1140 380z"/></g>
+      <g fill="#223756"><path d="M760 150 700 208 760 196 812 200z"/></g>
+      <rect y="372" width="1200" height="58" fill="#0a1322"/>
+      <path d="M0 400H1200" stroke="#24364f" stroke-width="3" stroke-dasharray="40 30"/>
+      <ellipse cx="610" cy="374" rx="480" ry="10" fill="#050b14" opacity=".7"/>
+      <path d="M176 120H900Q962 122 978 162L860 176V330H176Q150 330 150 304V146Q150 120 176 120Z" fill="url(#body)"/>
+      <path d="M860 176L978 162Q1012 192 1040 248L1060 270V318Q1060 330 1048 330H860Z" fill="url(#body)"/>
+      <path d="M884 192L966 182Q994 208 1018 256H884Z" fill="url(#glass)"/>
+      <path d="M150 292H1060" stroke="#1b232e" stroke-width="10"/>
+      <path d="M150 280C400 280 600 262 860 238" stroke="#e0782f" stroke-width="3" fill="none"/>
+      <rect x="1046" y="272" width="14" height="16" rx="3" fill="#ffe7b0"/>
+      <rect x="296" y="98" width="178" height="18" rx="3" fill="url(#pv)" stroke="#9fb6d6" stroke-width="1.5"/>
+      <rect x="490" y="98" width="178" height="18" rx="3" fill="url(#pv)" stroke="#9fb6d6" stroke-width="1.5"/>
+      <g stroke="#6f8db8" stroke-width="1"><path d="M340 98v18M385 98v18M430 98v18M534 98v18M579 98v18M624 98v18"/></g>
+      <path d="M730 120Q760 92 790 120Z" fill="#cfd6df" stroke="#8a94a2" stroke-width="1.5"/>
+      <rect x="250" y="121" width="560" height="9" rx="4" fill="#5b6470"/>
+      <rect x="196" y="146" width="612" height="168" rx="14" fill="#0f1d31" stroke="#d6b47e" stroke-width="2"/>
+      <g><circle cx="600" cy="166" r="40" fill="url(#led)"/><circle cx="700" cy="166" r="40" fill="url(#led)"/><rect x="590" y="152" width="20" height="5" rx="2" fill="#fff2cf"/><rect x="690" y="152" width="20" height="5" rx="2" fill="#fff2cf"/></g>
+      <rect x="222" y="244" width="92" height="62" rx="7" fill="#2c3139" stroke="#4b5260"/><rect x="236" y="236" width="12" height="9" fill="#c33"/><rect x="288" y="236" width="12" height="9" fill="#333b48"/><rect x="232" y="262" width="72" height="8" rx="3" fill="#7ad08a"/>
+      <rect x="334" y="196" width="70" height="110" rx="6" fill="#1f6fb8"/><rect x="344" y="210" width="50" height="8" rx="2" fill="#9cc6ef"/>
+      <rect x="424" y="236" width="50" height="70" rx="5" fill="#1f6fb8"/><g stroke="#165893" stroke-width="2"><path d="M432 250h34M432 258h34M432 266h34"/></g>
+      <rect x="492" y="258" width="46" height="48" rx="5" fill="#1f6fb8"/>
+      <rect x="494" y="176" width="52" height="36" rx="4" fill="#0b1626" stroke="#c9cdd3" stroke-width="1.5"/><g fill="#7ad08a"><rect x="502" y="196" width="6" height="10"/><rect x="511" y="190" width="6" height="16"/><rect x="520" y="184" width="6" height="22"/></g><rect x="529" y="188" width="8" height="18" fill="#d6b47e"/>
+      <path d="M268 309H515" stroke="#b8402f" stroke-width="4"/>
+      <g stroke="#b8402f" stroke-width="3"><path d="M268 306v3M369 306v3M449 306v3M515 306v3"/></g>
+      <path class="flow" d="M449 116V236" stroke="#ffd58a" stroke-width="4" fill="none"/>
+      <path class="flow" d="M449 309H268" stroke="#ffd58a" stroke-width="4" fill="none"/>
+      <path class="flow" d="M1000 312V322H515V306" stroke="#e0782f" stroke-width="3" fill="none" opacity=".85"/>
+      <path d="M404 230H424M404 194H494" stroke="#9cc6ef" stroke-width="2" fill="none"/>
+      <rect x="566" y="262" width="82" height="44" rx="9" fill="#3a404a" stroke="#58606c"/><circle cx="588" cy="284" r="11" fill="#2a2f37" stroke="#e0782f" stroke-width="2"/>
+      <path d="M648 276C664 276 660 252 676 252" stroke="#58606c" stroke-width="8" fill="none"/>
+      <g stroke="#e0782f" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".9"><path d="M600 252c-6-8 6-14 0-22"/><path d="M614 252c-6-8 6-14 0-22"/><path d="M628 252c-6-8 6-14 0-22"/></g>
+      <rect x="682" y="222" width="72" height="84" rx="12" fill="#dde1e6"/><rect x="694" y="236" width="48" height="12" rx="3" fill="#0b1626"/><circle cx="702" cy="242" r="3" fill="#e0782f"/>
+      <g stroke-width="4" fill="none"><path d="M700 306v8" stroke="#d64545"/><path d="M736 306v8" stroke="#3f7fd6"/></g>
+      <g><circle cx="300" cy="330" r="46" fill="#111820"/><circle cx="300" cy="330" r="24" fill="#b9c0c9"/><circle cx="300" cy="330" r="8" fill="#5b6470"/></g>
+      <g><circle cx="932" cy="330" r="46" fill="#111820"/><circle cx="932" cy="330" r="24" fill="#b9c0c9"/><circle cx="932" cy="330" r="8" fill="#5b6470"/></g>
+      <g id="marks" font-family="Jost,sans-serif" font-weight="600" font-size="20" text-anchor="middle"></g>
+    </svg>
+    <div class="legend" id="legend"></div>
+  </figure>
+</div></section>
+
+<style>
+#historia{background:var(--navy);color:#e8ebf0;overflow:clip;position:relative}
+.stg{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(18px,2.5vw,32px);align-items:center;max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.sfig{width:100%;border-radius:24px;background:linear-gradient(180deg,#0e1c31,#14243c);border:1px solid #24364f;overflow:hidden}
+.sfig svg{display:block;width:100%;height:auto}
+#historia .part{transition:opacity .6s ease}
+.shd{font-size:15px;color:#a9b3c1;margin:0 0 10px}
+.panel h3{font-size:clamp(28px,3.2vw,42px);font-weight:300;margin-bottom:12px}
+.panel p{color:#a9b3c1;margin:0 0 14px;max-width:62ch}
+.panel .pp{color:var(--gold);font-size:18px;margin:0}
+#historia:not(.live) .panel h3{font-size:clamp(24px,2.2vw,30px)}
+.panel .btn{margin-top:8px}
+.dots{display:none}
+#historia:not(.live) .stg{grid-template-columns:1fr}
+#historia:not(.live) .panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px}
+#historia.live .stg{align-content:center}
+.ctrl{display:none;align-items:center;gap:14px;margin-top:12px}
+#historia.live .ctrl{display:flex}
+.pp-btn{width:44px;height:44px;border-radius:50%;border:1px solid #33496a;background:transparent;color:#e8ebf0;cursor:pointer;display:grid;place-items:center;flex:none}
+.pp-btn:hover{border-color:var(--gold);color:var(--gold)}
+.pp-btn svg{width:16px;height:16px;fill:currentColor}
+#historia.live .sfig{width:min(100%,calc((100svh - 320px) * 2.79));justify-self:center}
+#historia.live .stg>div:last-child{position:relative;width:min(100%,calc((100svh - 320px) * 2.79));justify-self:center}
+#historia.live .panels{position:relative;min-height:175px}
+#historia.live .panel{position:absolute;left:0;right:0;top:0;transform:translateY(14px);opacity:0;visibility:hidden;transition:opacity .55s ease,transform .55s ease,visibility .55s}
+#historia.live .panel.on{opacity:1;visibility:visible;transform:none}
+#historia.live .dots{display:flex;gap:6px;flex:1;max-width:420px}
+.dots button{flex:1;height:44px;border:0;padding:0;background:none;cursor:pointer;position:relative}
+.dots button::before,.dots button::after{content:"";position:absolute;left:0;top:20px;height:3px;border-radius:2px}
+.dots button::before{right:0;background:#24364f}
+.dots button::after{width:0;background:var(--gold)}
+.dots button.done::after{width:100%}
+.dots button.now::after{animation:fillbar var(--dur,4s) linear forwards}
+#historia.paused .dots button.now::after{animation-play-state:paused}
+@keyframes fillbar{to{width:100%}}
+#historia[data-step="1"] .part:not(.p1),#historia[data-step="2"] .part:not(.p2),#historia[data-step="3"] .part:not(.p3),#historia[data-step="4"] .part:not(.p4),#historia[data-step="5"] .part:not(.p5),#historia[data-step="6"] .part:not(.p6){opacity:.14}
+@media(max-width:860px){#historia.live .stg{gap:12px;padding-top:60px}#historia.live .panels{min-height:250px}}
+</style>
+<section id="historia" data-step="0" aria-label="Recorrido por la instalación"><div class="stg">
+  <figure class="sfig" style="margin:0">
+<svg id="storysvg" viewBox="0 0 1200 430" role="img" aria-label="Instalación completa de una autocaravana, pieza a pieza">
+      <defs>
+        <linearGradient id="s-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e6ea"/><stop offset="1" stop-color="#9ca3ad"/></linearGradient>
+        <linearGradient id="s-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c4466"/><stop offset="1" stop-color="#0d1828"/></linearGradient>
+        <linearGradient id="s-pv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a2f52"/><stop offset="1" stop-color="#2b4a7a"/></linearGradient>
+        <radialGradient id="s-sun"><stop offset="0" stop-color="#ffd58a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd58a" stop-opacity="0"/></radialGradient>
+        <radialGradient id="s-led"><stop offset="0" stop-color="#fff2cf" stop-opacity=".55"/><stop offset="1" stop-color="#fff2cf" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle cx="120" cy="70" r="120" fill="url(#s-sun)"/><circle cx="120" cy="70" r="26" fill="#ffd58a"/>
+      <g fill="#1a2b45"><path d="M520 380 760 150 1000 380z"/><path d="M820 380 980 210 1140 380z"/></g>
+      <g fill="#223756"><path d="M760 150 700 208 760 196 812 200z"/></g>
+      <rect y="372" width="1200" height="58" fill="#0a1322"/>
+      <path d="M0 400H1200" stroke="#24364f" stroke-width="3" stroke-dasharray="40 30"/>
+      <ellipse cx="610" cy="374" rx="480" ry="10" fill="#050b14" opacity=".7"/>
+      <path d="M176 120H900Q962 122 978 162L860 176V330H176Q150 330 150 304V146Q150 120 176 120Z" fill="url(#s-body)"/>
+      <path d="M860 176L978 162Q1012 192 1040 248L1060 270V318Q1060 330 1048 330H860Z" fill="url(#s-body)"/>
+      <path d="M884 192L966 182Q994 208 1018 256H884Z" fill="url(#s-glass)"/>
+      <path d="M150 292H1060" stroke="#1b232e" stroke-width="10"/>
+      <path d="M150 280C400 280 600 262 860 238" stroke="#e0782f" stroke-width="3" fill="none"/>
+      <rect x="1046" y="272" width="14" height="16" rx="3" fill="#ffe7b0"/>
+<g class="part p1"><rect x="296" y="98" width="178" height="18" rx="3" fill="url(#s-pv)" stroke="#9fb6d6" stroke-width="1.5"/></g>
+<g class="part p1"><rect x="490" y="98" width="178" height="18" rx="3" fill="url(#s-pv)" stroke="#9fb6d6" stroke-width="1.5"/></g>
+<g class="part p1"><g stroke="#6f8db8" stroke-width="1"><path d="M340 98v18M385 98v18M430 98v18M534 98v18M579 98v18M624 98v18"/></g></g>
+<g class="part p6"><path d="M730 120Q760 92 790 120Z" fill="#cfd6df" stroke="#8a94a2" stroke-width="1.5"/></g>
+<g class="part p6"><rect x="250" y="121" width="560" height="9" rx="4" fill="#5b6470"/></g>
+      <rect x="196" y="146" width="612" height="168" rx="14" fill="#0f1d31" stroke="#d6b47e" stroke-width="2"/>
+      <g><circle cx="600" cy="166" r="40" fill="url(#s-led)"/><circle cx="700" cy="166" r="40" fill="url(#s-led)"/><rect x="590" y="152" width="20" height="5" rx="2" fill="#fff2cf"/><rect x="690" y="152" width="20" height="5" rx="2" fill="#fff2cf"/></g>
+<g class="part p2"><rect x="222" y="244" width="92" height="62" rx="7" fill="#2c3139" stroke="#4b5260"/><rect x="236" y="236" width="12" height="9" fill="#c33"/><rect x="288" y="236" width="12" height="9" fill="#333b48"/><rect x="232" y="262" width="72" height="8" rx="3" fill="#7ad08a"/></g>
+<g class="part p3"><rect x="334" y="196" width="70" height="110" rx="6" fill="#1f6fb8"/><rect x="344" y="210" width="50" height="8" rx="2" fill="#9cc6ef"/></g>
+<g class="part p3"><rect x="424" y="236" width="50" height="70" rx="5" fill="#1f6fb8"/><g stroke="#165893" stroke-width="2"><path d="M432 250h34M432 258h34M432 266h34"/></g></g>
+<g class="part p3"><rect x="492" y="258" width="46" height="48" rx="5" fill="#1f6fb8"/></g>
+<g class="part p3"><rect x="494" y="176" width="52" height="36" rx="4" fill="#0b1626" stroke="#c9cdd3" stroke-width="1.5"/><g fill="#7ad08a"><rect x="502" y="196" width="6" height="10"/><rect x="511" y="190" width="6" height="16"/><rect x="520" y="184" width="6" height="22"/></g><rect x="529" y="188" width="8" height="18" fill="#d6b47e"/></g>
+<g class="part p2"><path d="M268 309H515" stroke="#b8402f" stroke-width="4"/></g>
+<g class="part p2"><g stroke="#b8402f" stroke-width="3"><path d="M268 306v3M369 306v3M449 306v3M515 306v3"/></g></g>
+<g class="part p1"><path class="flow" d="M449 116V236" stroke="#ffd58a" stroke-width="4" fill="none"/></g>
+<g class="part p2"><path class="flow" d="M449 309H268" stroke="#ffd58a" stroke-width="4" fill="none"/></g>
+<g class="part p3"><path class="flow" d="M1000 312V322H515V306" stroke="#e0782f" stroke-width="3" fill="none" opacity=".85"/></g>
+<g class="part p3"><path d="M404 230H424M404 194H494" stroke="#9cc6ef" stroke-width="2" fill="none"/></g>
+<g class="part p4"><rect x="566" y="262" width="82" height="44" rx="9" fill="#3a404a" stroke="#58606c"/><circle cx="588" cy="284" r="11" fill="#2a2f37" stroke="#e0782f" stroke-width="2"/></g>
+<g class="part p4"><path d="M648 276C664 276 660 252 676 252" stroke="#58606c" stroke-width="8" fill="none"/></g>
+<g class="part p4"><g stroke="#e0782f" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".9"><path d="M600 252c-6-8 6-14 0-22"/><path d="M614 252c-6-8 6-14 0-22"/><path d="M628 252c-6-8 6-14 0-22"/></g></g>
+<g class="part p5"><rect x="682" y="222" width="72" height="84" rx="12" fill="#dde1e6"/><rect x="694" y="236" width="48" height="12" rx="3" fill="#0b1626"/><circle cx="702" cy="242" r="3" fill="#e0782f"/></g>
+<g class="part p5"><g stroke-width="4" fill="none"><path d="M700 306v8" stroke="#d64545"/><path d="M736 306v8" stroke="#3f7fd6"/></g></g>
+      <g><circle cx="300" cy="330" r="46" fill="#111820"/><circle cx="300" cy="330" r="24" fill="#b9c0c9"/><circle cx="300" cy="330" r="8" fill="#5b6470"/></g>
+      <g><circle cx="932" cy="330" r="46" fill="#111820"/><circle cx="932" cy="330" r="24" fill="#b9c0c9"/><circle cx="932" cy="330" r="8" fill="#5b6470"/></g>
+    </svg>
+  </figure>
+  <div><div class="panels"><div class="panel on" data-i="0"><p class="shd">Así es una instalación Noma</p><h3>Así queda tu autocaravana</h3><p>Recorremos una instalación completa, pieza a pieza, tal y como la montamos en el taller.</p></div><div class="panel" data-i="1"><h3>Placas solares</h3><p>Hasta 400 W en el techo, con soportes y pasacables estancos bien sellados. Cargan la batería aunque pases días parado.</p><p class="pp">Pack Solar desde 890 €</p></div><div class="panel" data-i="2"><h3>Batería de litio Redodo</h3><p>LiFePO4 con BMS integrado: el doble de energía útil que una de plomo, la mitad de peso y miles de ciclos de carga.</p><p class="pp">Pack Litio desde 1.290 €</p></div><div class="panel" data-i="3"><h3>El cerebro Victron</h3><p>MultiPlus-II para el 230 V, SmartSolar para las placas, Orion para cargar en marcha y Cerbo GX para verlo todo desde el móvil.</p><p class="pp">Autonomía Total desde 4.490 €</p></div><div class="panel" data-i="4"><h3>Calefacción Webasto</h3><p>Calefacción diésel que tira del depósito del vehículo. Vivienda caliente en minutos y sin bombonas de gas.</p><p class="pp">Instalada desde 1.590 €</p></div><div class="panel" data-i="5"><h3>Agua caliente Truma</h3><p>Truma Therme o Combi para tener agua caliente en la ducha y en la cocina, estés donde estés.</p><p class="pp">Instalada desde 890 €</p></div><div class="panel" data-i="6"><h3>Claraboya, toldo y accesorios</h3><p>Claraboyas Dometic, toldos Fiamma y portabicis Thule, montados con sellado profesional para que no entre ni una gota.</p><p class="pp">Montaje desde 149 €</p></div><div class="panel" data-i="7"><h3>Todo conectado, todo explicado</h3><p>Te entregamos la autocaravana probada, con la app Victron configurada en tu móvil y el mantenimiento explicado.</p><a class="btn" href="#presupuesto">Presupuesto en 1 minuto</a></div></div><div class="ctrl"><button type="button" class="pp-btn" id="pp" aria-label="Pausar el recorrido"><svg viewBox="0 0 16 16" id="ppi"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg></button><div class="dots" id="dots"><button type="button" aria-label="Ver Inicio"></button><button type="button" aria-label="Ver Placas solares"></button><button type="button" aria-label="Ver Batería Redodo"></button><button type="button" aria-label="Ver Equipos Victron"></button><button type="button" aria-label="Ver Webasto"></button><button type="button" aria-label="Ver Truma"></button><button type="button" aria-label="Ver Claraboya y toldo"></button><button type="button" aria-label="Ver Final"></button></div></div></div>
+</div></section>
+
+<style>
+.probs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.prob{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .2s,border-color .2s}
+.prob:hover{transform:translateY(-3px);border-color:var(--gold)}
+.prob h3{font-size:22px;font-weight:500}
+.prob p{margin:0;color:var(--soft);font-size:16px}
+.prob span{margin-top:auto;color:var(--goldk);font-weight:500;font-size:15.5px}
+@media(max-width:1000px){.probs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.probs{grid-template-columns:1fr}}
+</style>
+<section class="band" id="problemas"><div class="wrap">
+  <div class="shead"><h2 id="pr-titulo">¿Te suena alguno de estos problemas?</h2><p class="lead" id="pr-texto">Son los motivos por los que más nos visitan. Todos tienen solución, y normalmente en uno o dos días de taller.</p></div>
+  <div class="probs" id="probs">
+    <a class="prob" href="#packs" data-pack="Pack Litio"><h3>Mi batería no aguanta ni una noche</h3><p>Las baterías de plomo pierden capacidad con los años. Una de litio Redodo te da el doble de energía útil con la mitad de peso.</p><span>Ver Pack Litio</span></a>
+    <a class="prob" href="#packs" data-pack="Pack Autonomía Total"><h3>Quiero acampar sin depender del camping</h3><p>Placas solares, litio e inversor Victron para usar la nevera, el portátil o la cafetera días enteros sin enchufe.</p><span>Ver Pack Autonomía Total</span></a>
+    <a class="prob" href="#packs" data-pack="Calefacción Webasto"><h3>Paso frío en invierno</h3><p>Una calefacción Webasto diésel tira del depósito del vehículo y calienta la vivienda en minutos, sin bombonas.</p><span>Ver calefacción Webasto</span></a>
+    <a class="prob" href="#packs" data-pack="Diagnóstico y reparación"><h3>Algo ha dejado de funcionar</h3><p>Luces, bomba de agua, cargador, cerraduras, filtraciones… Diagnosticamos la avería y te damos precio antes de repararla.</p><span>Ver diagnóstico y reparación</span></a>
+  </div>
+</div></section>
+
+<style>
+.packs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pack{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.pack.top3{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.pack .flag{position:absolute;top:-12px;left:20px;background:var(--gold);color:#14100a;font-size:13px;font-weight:600;padding:3px 12px;border-radius:999px}
+.pack h3{font-size:21px;font-weight:500}
+.pack .brandl{font-size:14px;color:var(--soft);margin:-6px 0 0}
+.price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.price small{font-size:14px;color:var(--soft)}
+.price b{font-size:clamp(28px,2.6vw,34px);font-weight:400;color:var(--goldk);white-space:nowrap;line-height:1}
+.pack ul{list-style:none;padding:0;margin:0;display:grid;gap:7px;font-size:15px}
+.pack li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;line-height:1.35}
+.pack li::before{content:"";width:9px;height:9px;margin-top:6px;border-radius:50%;border:2px solid var(--goldk)}
+.pack .btn{margin-top:auto;min-height:44px;font-size:15px}
+.rates{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:24px;padding:16px 20px;border:1px dashed var(--line);border-radius:14px;font-size:15.5px}
+.rates b{color:var(--goldk);font-weight:500;white-space:nowrap}
+@media(max-width:1100px){.packs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.packs{grid-template-columns:1fr}}
+</style>
+<section class="band" id="packs" style="padding-top:0"><div class="wrap">
+  <div class="shead"><h2 id="pk-titulo">Packs con precio cerrado de partida</h2><p class="lead" id="pk-texto">Material de primeras marcas e instalación incluidos. Elige uno y te confirmamos el precio exacto para tu vehículo.</p></div>
+  <div class="packs" id="packlist"></div>
+  <div class="rates" id="rates"><span>Mano de obra de taller <b>45 €/h</b></span><span>Diagnóstico de averías <b>desde 45 €</b></span><span>Revisión antes del viaje <b>desde 89 €</b></span><span>Presupuesto <b>sin compromiso</b></span></div>
+  <p class="demo" id="pk-nota">Precios orientativos de demostración, IVA incluido. El precio final depende del vehículo y de la instalación existente.</p>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.svc svg{width:44px;height:44px;stroke:var(--goldk);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:22px;font-weight:500}
+.svc p{margin:0;color:var(--soft);font-size:16px}
+.svc ul{list-style:none;padding:0;margin:auto 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.svc li{font-size:13.5px;padding:4px 11px;border-radius:999px;background:color-mix(in srgb,var(--gold) 16%,transparent)}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="band dark" id="servicios"><div class="wrap">
+  <div class="shead"><h2 id="sv-titulo">Instalaciones y reparaciones para todo el vehículo</h2><p class="lead" id="sv-texto">Autocaravanas, campers, caravanas, camiones y vehículos con carrocería especial. Todo el sistema eléctrico que montamos es Victron.</p></div>
+  <div class="grid" id="svcs"></div>
+</div></section>
+
+<style>
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,64px);align-items:center}
+.cmp{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/10;background:#0b1626;--x:50%;user-select:none}
+.cmp svg{position:absolute;inset:0;width:100%;height:100%}
+.cmp .after{clip-path:inset(0 0 0 var(--x))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--gold);pointer-events:none}
+.cmp .bar::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--gold);color:#14100a;display:grid;place-items:center;font-size:20px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .lab{position:absolute;top:14px;padding:4px 12px;border-radius:999px;background:rgba(11,22,38,.85);color:#fff;font-size:14px;pointer-events:none}
+.ticks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.ticks li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}
+.ticks svg{width:22px;height:22px;margin-top:3px;stroke:var(--goldk);fill:none;stroke-width:2}
+@media(max-width:860px){.ba{grid-template-columns:1fr}}
+</style>
+<section class="band" id="trabajos"><div class="wrap ba">
+  <div>
+    <h2 id="tr-titulo">Así dejamos una instalación</h2>
+    <p class="lead" id="tr-texto">Desliza para comparar. La diferencia no solo se ve: un cableado bien hecho es más seguro, falla menos y se puede ampliar en el futuro.</p>
+    <ul class="ticks" id="tr-puntos">
+      <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg><span>Secciones de cable calculadas y cada circuito con su fusible.</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg><span>Cableado canalizado, etiquetado y con los equipos accesibles.</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg><span>Configuración Victron hecha y explicada en tu móvil al entregarte el vehículo.</span></li>
+    </ul>
+  </div>
+  <div>
+    <div class="cmp" id="cmp">
+      <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="500" fill="#3a3530"/><rect x="60" y="60" width="680" height="380" rx="8" fill="#5a524a"/><rect x="110" y="300" width="170" height="110" rx="8" fill="#2a2a2a"/><rect x="125" y="285" width="22" height="18" fill="#b33"/><rect x="243" y="285" width="22" height="18" fill="#333"/><g id="mess" fill="none" stroke-linecap="round"></g><rect x="470" y="110" width="110" height="70" rx="4" fill="#8a8a80"/><rect x="600" y="260" width="80" height="120" rx="4" fill="#77776e"/></svg>
+      <svg class="after" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="500" fill="#101d30"/><rect x="60" y="60" width="680" height="380" rx="8" fill="#e8ebef"/><rect x="100" y="300" width="190" height="110" rx="10" fill="#2c3139"/><rect x="118" y="285" width="22" height="18" fill="#c33"/><rect x="250" y="285" width="22" height="18" fill="#333b48"/><rect x="120" y="330" width="150" height="16" rx="4" fill="#7ad08a"/><rect x="330" y="120" width="120" height="190" rx="8" fill="#1f6fb8"/><rect x="345" y="140" width="90" height="14" rx="3" fill="#9cc6ef"/><rect x="480" y="120" width="90" height="110" rx="8" fill="#1f6fb8"/><rect x="480" y="250" width="90" height="60" rx="8" fill="#1f6fb8"/><rect x="600" y="120" width="100" height="70" rx="6" fill="#0b1626" stroke="#9aa3ad" stroke-width="3"/><g fill="#7ad08a"><rect x="615" y="160" width="12" height="18"/><rect x="633" y="150" width="12" height="28"/><rect x="651" y="140" width="12" height="38"/></g><rect x="88" y="420" width="624" height="12" rx="4" fill="#c4cad2"/><g stroke-width="6" fill="none" stroke-linecap="round"><path d="M195 300V250H390V310" stroke="#c33"/><path d="M215 300V270H525V310" stroke="#c33"/><path d="M175 410V426H700" stroke="#222"/><path d="M390 120V90H525V120" stroke="#222"/><path d="M570 155H600" stroke="#222"/></g><g fill="#0b1626" font-family="Jost,sans-serif" font-size="16"><text x="600" y="215">Cerbo GX</text><text x="105" y="280">Redodo 200 Ah</text><text x="335" y="335">MultiPlus-II</text></g><rect x="610" y="260" width="90" height="120" rx="6" fill="#fff" stroke="#9aa3ad" stroke-width="2"/><g fill="#d6b47e"><rect x="624" y="278" width="62" height="10" rx="2"/><rect x="624" y="298" width="62" height="10" rx="2"/><rect x="624" y="318" width="62" height="10" rx="2"/><rect x="624" y="338" width="62" height="10" rx="2"/></g></svg>
+      <span class="lab" style="left:14px">Antes</span><span class="lab" style="right:14px">Después</span>
+      <div class="bar"></div>
+      <input type="range" id="cmpr" min="5" max="95" value="50" aria-label="Comparar antes y después">
+    </div>
+    <p class="demo" id="tr-pie">Ilustración de ejemplo. Mira nuestros trabajos reales en <a href="https://www.instagram.com/nomacampers/" target="_blank" rel="noopener">Instagram</a> y <a href="https://www.tiktok.com/@noma.camper" target="_blank" rel="noopener">TikTok</a>.</p>
+  </div>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;cursor:zoom-in;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{padding:14px 16px}
+.gal figcaption b{display:block;font-weight:500}
+.gal figcaption span{color:var(--soft);font-size:15px}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pimg{width:calc(100% + 48px);max-width:none;margin:-24px -24px 4px;aspect-ratio:16/10;object-fit:cover;border-radius:19px 19px 0 0}
+.lb{position:fixed;inset:0;z-index:120;background:rgba(5,10,18,.92);display:none;place-items:center;padding:20px;cursor:zoom-out}
+.lb.on{display:grid}
+.lb img{max-width:min(1200px,100%);max-height:88svh;border-radius:12px}
+</style>
+<section class="band" id="galeria" hidden style="padding-top:0"><div class="wrap">
+  <div class="shead"><h2 id="gl-titulo">Trabajos realizados</h2></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+<div class="lb" id="lb" role="dialog" aria-label="Foto ampliada"><img alt=""></div>
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #33496a;background:transparent;color:#c8d0db;font:15px Jost,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#14100a}
+.chip small{font-size:13px;opacity:.75;white-space:nowrap}
+.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ctl label,.ctl .lbl{display:block;font-size:15px;color:#c8d0db;margin-bottom:6px}
+.seg{display:flex;border:1px solid #33496a;border-radius:999px;padding:3px}
+.seg button{flex:1;min-height:40px;border:0;border-radius:999px;background:transparent;color:#c8d0db;font:15px Jost,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:#24364f;color:#fff}
+input[type=range]{width:100%;accent-color:var(--gold);height:44px}
+.res{background:var(--navy2);border:1px solid #24364f;border-radius:22px;padding:clamp(20px,3vw,30px)}
+.bat{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+.cell{position:relative;flex:1;height:64px;border:2px solid var(--silver);border-radius:12px;padding:5px}
+.cell::after{content:"";position:absolute;right:-10px;top:19px;width:8px;height:22px;border-radius:0 4px 4px 0;background:var(--silver)}
+.fill{height:100%;border-radius:7px;background:linear-gradient(90deg,var(--gold),#f0d9ae);transition:width .5s}
+.pct{font-size:14px;color:#a9b3c1;line-height:1.3;width:8.5em}
+.kit{list-style:none;padding:0;margin:0;font-size:15px}
+.kit li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #24364f}
+.kit li span:last-child{color:#a9b3c1;text-align:right}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:16px 0 4px}
+.total b{font-size:clamp(30px,3.4vw,42px);font-weight:300;color:var(--gold);white-space:nowrap;line-height:1.1}
+.total span{color:#a9b3c1;font-size:15px}
+@media(max-width:860px){.calc{grid-template-columns:1fr}}
+@media(max-width:480px){.ctl{grid-template-columns:1fr}}
+</style>
+<section class="band dark" id="calculadora"><div class="wrap calc">
+  <div>
+    <h2>Calcula tu instalación solar y su precio</h2>
+    <p class="lead">Marca lo que usas en un día normal de viaje. Te proponemos la batería Redodo, las placas y los equipos Victron que necesitas, con un precio aproximado instalado.</p>
+    <div class="chips" id="chips"></div>
+    <div class="ctl">
+      <div><span class="lbl" id="l-uso">Cuándo viajas</span><div class="seg" role="group" aria-labelledby="l-uso"><button type="button" data-hsp="5.5" aria-pressed="true">En verano</button><button type="button" data-hsp="3" aria-pressed="false">Todo el año</button></div></div>
+      <div><label for="dias">Días sin sol que quieres aguantar: <b id="diasv">2</b></label><input type="range" id="dias" min="1" max="4" step="1" value="2"></div>
+    </div>
+  </div>
+  <div class="res" aria-live="polite">
+    <div class="bat"><div class="cell"><div class="fill" id="fill" style="width:40%"></div></div><div class="pct" id="pct"></div></div>
+    <ul class="kit" id="kit"></ul>
+    <div class="total"><span>Precio aproximado instalado</span><b id="tot">—</b></div>
+    <div class="ctas" style="margin-top:14px"><a class="btn" href="#presupuesto" id="calc-go">Pedir presupuesto con esta configuración</a></div>
+    <p class="demo" style="color:#8f9aab">Cálculo orientativo con consumos típicos y precios de demostración. El dimensionado final lo ajustamos contigo.</p>
+  </div>
+</div></section>
+
+<style>
+.brands{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--line);gap:1px}
+.brands div{background:var(--card);padding:22px 10px;text-align:center;font-size:clamp(17px,1.6vw,21px);font-weight:500;letter-spacing:.01em;line-height:1.2}
+.brands small{display:block;font-size:13px;font-weight:400;color:var(--soft);margin-top:4px}
+.whys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px}
+.whys h3{font-size:21px;font-weight:500;margin-bottom:6px}
+.whys p{margin:0;color:var(--soft)}
+@media(max-width:1000px){.brands{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.brands{grid-template-columns:repeat(2,minmax(0,1fr))}.whys{grid-template-columns:1fr}}
+@media(min-width:561px) and (max-width:860px){.whys{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="marcas"><div class="wrap">
+  <div class="shead"><h2 id="mc-titulo">Instalamos marcas en las que confiamos</h2><p class="lead" id="mc-texto">Material original con garantía oficial del fabricante. Si un equipo falla, sabemos a quién llamar y tú no te quedas tirado.</p></div>
+  <div class="brands" id="brands">
+    <div>Victron Energy<small>Sistema eléctrico</small></div><div>Redodo<small>Baterías de litio</small></div><div>Webasto<small>Calefacción</small></div><div>Truma<small>Agua caliente</small></div><div>Dometic<small>Neveras y claraboyas</small></div><div>Fiamma<small>Toldos y accesorios</small></div><div>Thule<small>Portabicis</small></div>
+  </div>
+  <div class="whys" id="whys">
+    <div><h3>Por qué todo Victron</h3><p>Inversores, cargadores, reguladores y monitores del mismo fabricante hablan entre sí. Ves y ajustas toda la instalación desde la app VictronConnect y, con un Cerbo GX, también a distancia.</p></div>
+    <div><h3>Litio Redodo LiFePO4</h3><p>Química de litio-ferrofosfato, la más segura para vivienda, con BMS de protección integrado, miles de ciclos de carga y aproximadamente la mitad de peso que el plomo.</p></div>
+    <div><h3>Confort Webasto y Truma</h3><p>Calefacción estacionaria diésel Webasto y agua caliente Truma: los equipos que montan los grandes fabricantes de autocaravanas, con recambios en toda Europa.</p></div>
+  </div>
+</div></section>
+
+<style>
+.route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative;margin-top:32px}
+.route::before{content:"";position:absolute;left:12px;right:12px;top:11px;height:2px;background:linear-gradient(90deg,var(--gold),var(--orange))}
+.stop{position:relative;padding-top:40px}
+.stop::before{content:"";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--navy);border:2px solid var(--gold)}
+.stop:last-child::before{background:var(--orange);border-color:var(--orange)}
+.stop h3{font-size:21px;font-weight:500;margin-bottom:6px}
+.stop p{margin:0;color:var(--soft);font-size:16px}
+@media(max-width:760px){.route{grid-template-columns:1fr;gap:4px}.route::before{left:11px;right:auto;top:12px;bottom:12px;width:2px;height:auto;background:linear-gradient(180deg,var(--gold),var(--orange))}.stop{padding:0 0 22px 44px}}
+</style>
+<section class="band dark" id="proceso"><div class="wrap">
+  <h2>Así trabajamos</h2>
+  <div class="route">
+    <div class="stop"><h3>Nos cuentas qué necesitas</h3><p>Con el asistente de presupuesto, por WhatsApp o en el taller. Si nos mandas fotos, mejor.</p></div>
+    <div class="stop"><h3>Presupuesto por escrito</h3><p>Te proponemos la solución con marcas y modelos concretos, precio y fecha de entrada.</p></div>
+    <div class="stop"><h3>Instalamos o reparamos</h3><p>Montaje limpio, cableado ordenado y protegido, componentes accesibles para el futuro.</p></div>
+    <div class="stop"><h3>Entrega explicada</h3><p>Probamos todo contigo, configuramos la app Victron en tu móvil y te enseñamos el mantenimiento.</p></div>
+  </div>
+</div></section>
+
+<style>
+.wiz{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:start}
+.direct{display:grid;gap:12px;margin-top:24px}
+.direct a,.direct div{display:flex;gap:14px;align-items:center;text-decoration:none;font-size:18px}
+.direct svg{width:26px;height:26px;stroke:var(--goldk);fill:none;stroke-width:1.6;flex:none}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,32px)}
+.prog{display:flex;gap:6px;margin-bottom:8px}
+.prog i{flex:1;height:5px;border-radius:3px;background:var(--line)}
+.prog i.on{background:var(--gold)}
+.stepn{font-size:14px;color:var(--soft);margin:0 0 6px}
+.box h3{font-size:26px;font-weight:400;margin-bottom:18px}
+.step{display:none}.step.on{display:block}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{min-height:56px;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:transparent;color:var(--ink);font:16px Jost,sans-serif;text-align:left;cursor:pointer;line-height:1.25}
+.tile small{display:block;color:var(--soft);font-size:13.5px}
+.tile[aria-pressed=true]{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 18%,transparent);box-shadow:0 0 0 1px var(--gold) inset}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.f{display:grid;gap:6px}.f.w{grid-column:1/-1}
+.f label,.f .lbl{font-size:15px;color:var(--soft)}
+.f input,.f select,.f textarea{font:16px Jost,sans-serif;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:11px 14px;min-height:48px;width:100%}
+.f textarea{min-height:110px;resize:vertical}
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:110px;border:2px dashed var(--line);border-radius:14px;cursor:pointer;color:var(--soft);text-align:center;padding:14px}
+.drop b{color:var(--goldk);font-weight:500}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px}
+.thumbs div{position:relative}
+.thumbs img{width:76px;height:76px;object-fit:cover;border-radius:10px}
+.thumbs button{position:absolute;top:-8px;right:-8px;width:28px;height:28px;border-radius:50%;border:0;background:var(--ink);color:var(--card);cursor:pointer;font-size:16px;line-height:1}
+.nav2{display:flex;justify-content:space-between;gap:12px;margin-top:22px;flex-wrap:wrap}
+.err{color:#d2552a;font-size:14.5px;min-height:1.2em;margin:12px 0 0}
+.sum{white-space:pre-wrap;font:15px/1.55 Jost,sans-serif;background:var(--paper);border-radius:12px;padding:14px;margin:0 0 14px;color:var(--ink)}
+.hint{font-size:14.5px;color:var(--soft);margin:12px 0 0}
+@media(max-width:900px){.wiz{grid-template-columns:1fr}}
+@media(max-width:520px){.fg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="presupuesto"><div class="wrap wiz">
+  <div>
+    <h2>Pide tu presupuesto en 1 minuto</h2>
+    <p class="lead">Cinco preguntas rápidas y te llega todo ordenado por WhatsApp. Te respondemos con precio y fecha para traer el vehículo.</p>
+    <div class="direct">
+      <a id="c-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1.2-1.2 1.8.8v1.6c-3.6.4-7.6-3.6-7.2-7.2h1.6l.8 1.8z"/></svg><span></span></a>
+      <a id="c-tel" href="#"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span></span></a>
+      <a id="c-mail" href="#"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span></span></a>
+    </div>
+    <p class="stepn" style="margin-top:26px">Síguenos y mira nuestros trabajos</p>
+    <div class="soc" style="margin-top:8px"><a href="https://www.instagram.com/nomacampers/" target="_blank" rel="noopener" data-red="instagram" aria-label="Noma Camper en Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@noma.camper" target="_blank" rel="noopener" data-red="tiktok" aria-label="Noma Camper en TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.8 2.4 4.6 5 5"/></svg></a><a href="https://www.facebook.com/profile.php?id=61574040239952" target="_blank" rel="noopener" data-red="facebook" aria-label="Noma Camper en Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V21M6 11h8"/></svg></a><a href="https://es.pinterest.com/nmacamper/" target="_blank" rel="noopener" data-red="pinterest" aria-label="Noma Camper en Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 21l2.2-9.5M10.6 15c3.6.8 6.4-1.4 6.4-4.6 0-2.8-2.2-4.9-5.1-4.9-3.1 0-5.2 2.2-5.2 4.8 0 1 .4 2 1 2.5"/></svg></a></div>
+  </div>
+  <div class="box" id="wizbox">
+    <div class="prog" id="prog"></div>
+    <p class="stepn" id="stepn"></p>
+    <div class="step" data-s="1"><h3>¿Qué vehículo tienes?</h3><div class="tiles" data-k="veh"></div></div>
+    <div class="step" data-s="2"><h3>¿Qué necesitas?</h3><div class="tiles" data-k="srv"></div></div>
+    <div class="step" data-s="3"><h3>Háblanos de tu vehículo</h3>
+      <div class="fg">
+        <div class="f"><label for="w-modelo">Marca y modelo</label><input id="w-modelo" placeholder="Ej.: Benimar Tessoro 482"></div>
+        <div class="f"><label for="w-anio">Año</label><input id="w-anio" inputmode="numeric" maxlength="4" placeholder="Ej.: 2019"></div>
+        <div class="f w"><label for="w-desc">Qué quieres hacer o qué falla</label><textarea id="w-desc" placeholder="Cuéntanos con tus palabras"></textarea></div>
+        <div class="f w"><span class="lbl">Fotos de la avería o del sitio de la instalación (opcional)</span>
+          <label class="drop" for="w-fotos"><b>Añadir fotos</b><span>Toca aquí o arrástralas</span><input type="file" id="w-fotos" accept="image/*" multiple></label>
+          <div class="thumbs" id="thumbs"></div></div>
+      </div></div>
+    <div class="step" data-s="4"><h3>¿Para cuándo lo necesitas?</h3>
+      <div class="tiles" data-k="urg"></div>
+      <p class="stepn" style="margin-top:20px">Días que te vendría bien traerlo</p>
+      <div class="tiles" data-k="dias" style="grid-template-columns:repeat(auto-fit,minmax(64px,1fr))"></div>
+      <p class="stepn" style="margin-top:20px">Horario preferido</p>
+      <div class="tiles" data-k="fran"></div></div>
+    <div class="step" data-s="5"><h3>¿Cómo te contactamos?</h3>
+      <div class="fg">
+        <div class="f"><label for="w-nombre">Nombre</label><input id="w-nombre" autocomplete="name"></div>
+        <div class="f"><label for="w-tel">Teléfono</label><input id="w-tel" type="tel" autocomplete="tel" inputmode="tel"></div>
+        <div class="f"><label for="w-email">Email (opcional)</label><input id="w-email" type="email" autocomplete="email"></div>
+        <div class="f"><label for="w-pueblo">Localidad</label><input id="w-pueblo" autocomplete="address-level2" placeholder="Ej.: Lucena"></div>
+      </div></div>
+    <div class="step" data-s="6"><h3>Tu solicitud está lista</h3>
+      <pre class="sum" id="sum"></pre>
+      <div class="ctas" style="margin-top:0"><button class="btn" type="button" id="w-submit">Enviar solicitud</button><a class="btn wa" id="w-send" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a><a class="btn ghost" id="w-mail" href="#">Enviar por email</a><button class="btn ghost" type="button" id="w-copy">Copiar texto</button></div>
+      <p class="hint" id="w-fhint"></p><p class="hint" id="w-status" role="status" style="font-size:16px"></p></div>
+    <p class="err" id="werr" role="alert"></p>
+    <div class="nav2"><button class="btn ghost" type="button" id="w-back">Atrás</button><button class="btn" type="button" id="w-next">Siguiente</button></div>
+  </div>
+</div></section>
+
+<style>
+.trail{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.trail figure{margin:0}
+.trail figure img{width:100%;aspect-ratio:7/5;object-fit:cover;border-radius:22px}
+.trail figcaption{font-size:13.5px;color:#8f9aab;padding-top:8px}
+.feat{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.feat li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;color:#c8d0db}
+.feat svg{width:24px;height:24px;margin-top:3px;stroke:var(--gold);fill:none;stroke-width:1.6}
+.feat b{color:#fff;font-weight:500}
+@media(max-width:860px){.trail{grid-template-columns:1fr}}
+</style>
+<section class="band dark" id="trail"><div class="wrap trail">
+  <figure><img id="tl-img" src="img/noma-trail.webp" alt="Lateral del prototipo NÖMA Motor Home Trail con su rotulación" width="900" height="640"><figcaption id="tl-pie">Imagen de prototipo. El diseño final puede variar.</figcaption></figure>
+  <div>
+    <h2 id="tl-titulo">NÖMA Trail: nuestra primera autocaravana</h2>
+    <p class="lead" id="tl-texto">Todo lo que aprendemos instalando y reparando va directo a la autocaravana que estamos desarrollando: compacta, preparada para salir del asfalto y diseñada en Puente Genil.</p>
+    <ul class="feat" id="tl-puntos">
+      <li><svg viewBox="0 0 24 24"><path d="M3 18 10 6l4 7 2-3 5 8z"/></svg><span><b>Versión 4×4 Trail</b> con neumáticos todoterreno para llegar más lejos.</span></li>
+      <li><svg viewBox="0 0 24 24"><rect x="3" y="7" width="15" height="10" rx="2"/><path d="M18 10h2v4h-2M7 10v4M11 10v4"/></svg><span><b>Energía Victron y litio</b> de serie, con la misma filosofía de instalación que aplicamos a nuestros clientes.</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M3 14c3-6 15-6 18 0M5 14v4h14v-4"/></svg><span><b>Célula aerodinámica</b> con frontal integrado y gran claraboya sobre la cabina.</span></li>
+    </ul>
+    <div class="ctas"><a class="btn" href="#presupuesto" data-pack="Información sobre NÖMA Trail" id="tl-boton">Quiero recibir novedades</a></div>
+  </div>
+</div></section>
+
+<style>
+.place{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.km{display:grid;gap:8px;margin-top:22px}
+.km div{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15.5px}
+.km i{display:block;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--gold),var(--orange))}
+.km span:last-child{white-space:nowrap;color:var(--soft);font-variant-numeric:tabular-nums}
+.addr{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:28px}
+.addr svg{width:100%;height:170px;display:block}
+.addr .in{padding:22px}
+.addr p{margin:0 0 4px}
+details{border-top:1px solid var(--line);padding:14px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:500;font-size:17px;min-height:30px}
+details p{color:var(--soft);margin:10px 0 0}
+.rev{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+@media(max-width:900px){.place{grid-template-columns:1fr}}
+</style>
+<section class="band" id="taller"><div class="wrap place">
+  <div>
+    <h2 id="z-titulo">Desde Puente Genil, para toda Andalucía</h2>
+    <p class="lead" id="z-texto">Estamos en el centro de Andalucía. Muchos clientes nos traen el vehículo desde otras provincias para instalaciones de uno o dos días.</p>
+    <div class="km" id="km"></div>
+    <p class="demo">Distancias aproximadas por carretera desde el taller.</p>
+    <div class="addr">
+      <svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="600" height="170" fill="#0b1626"/>
+        <g stroke="#1d2f49" stroke-width="14" fill="none"><path d="M-10 130C150 120 300 95 610 50"/><path d="M120-10 200 180"/><path d="M380-10C360 60 420 130 400 180"/></g>
+        <g stroke="#2a4163" stroke-width="5" fill="none"><path d="M-10 45 610 95"/><path d="M500-10 470 180"/></g>
+        <g fill="#14233a"><rect x="230" y="20" width="90" height="40" rx="4"/><rect x="430" y="110" width="70" height="40" rx="4"/><rect x="60" y="70" width="60" height="34" rx="4"/></g>
+        <rect x="282" y="92" width="74" height="40" rx="4" fill="#24364f" stroke="#d6b47e" stroke-width="2"/>
+        <path d="M318 24c-17 0-28 12-28 27 0 20 28 45 28 45s28-25 28-45c0-15-11-27-28-27z" fill="#e0782f"/><circle cx="318" cy="51" r="10" fill="#0b1626"/>
+      </svg>
+      <div class="in"><p style="font-size:21px;font-weight:500" id="a-nombre">Noma Camper</p><p id="a-dir">Calle Panaderos, 9 · Pol. Ind. Huerto del Francés</p><p id="a-cp">14500 Puente Genil, Córdoba</p>
+        <div class="ctas" style="margin-top:16px"><a class="btn" id="a-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Panaderos+9,+14500+Puente+Genil,+C%C3%B3rdoba" target="_blank" rel="noopener">Cómo llegar</a></div></div>
+    </div>
+  </div>
+  <div>
+    <h2 style="font-size:clamp(26px,3vw,36px)">Preguntas frecuentes</h2>
+    <div style="margin-top:18px" id="faq"></div>
+    <div class="rev"><span>¿Ya has trabajado con nosotros? Tu opinión en Google nos ayuda mucho.</span><a class="btn ghost" id="a-resenas" href="https://www.google.com/search?q=Noma+Camper+Puente+Genil" target="_blank" rel="noopener">Opinar en Google</a></div>
+  </div>
+</div></section>
+
+<style>
+.final{text-align:left;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center}
+.final h2{font-size:clamp(28px,3.6vw,42px)}
+@media(max-width:760px){.final{grid-template-columns:1fr}}
+footer{background:#070f1b;color:#a9b3c1;font-size:15px}
+footer .cols{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr));gap:32px;align-items:start}
+footer img{width:170px}
+footer h3{color:#e8ebf0;font-size:16px;font-weight:500;margin-bottom:10px}
+footer p{margin:0 0 6px}
+footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+.legal{border-top:1px solid #1a2a40;margin-top:36px;padding-top:18px;font-size:13.5px}
+@media(max-width:860px){footer .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){footer .cols{grid-template-columns:1fr}}
+</style>
+<section class="band dark"><div class="wrap final">
+  <div><h2 id="fin-titulo">¿Preparamos tu autocaravana para el próximo viaje?</h2><p class="lead" id="fin-texto">Escríbenos y te decimos precio y fecha. Sin compromiso.</p></div>
+  <div class="ctas" style="margin:0"><a class="btn" href="#presupuesto">Pedir presupuesto</a><a class="btn wa" id="f-wa" href="#" target="_blank" rel="noopener">WhatsApp</a></div>
+</div></section>
+<footer class="band"><div class="wrap">
+  <div class="cols">
+    <div><img src="img/logo.webp" alt="NÖMA Motor Home" width="665" height="479" loading="lazy"><p style="margin-top:14px;max-width:34ch" id="f-desc">Taller de autocaravanas, campers y vehículos vivienda en Puente Genil. Futuro fabricante de autocaravanas NÖMA.</p><div class="soc" style="--goldk:#d6b47e"><a href="https://www.instagram.com/nomacampers/" target="_blank" rel="noopener" data-red="instagram" aria-label="Noma Camper en Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@noma.camper" target="_blank" rel="noopener" data-red="tiktok" aria-label="Noma Camper en TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.8 2.4 4.6 5 5"/></svg></a><a href="https://www.facebook.com/profile.php?id=61574040239952" target="_blank" rel="noopener" data-red="facebook" aria-label="Noma Camper en Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V21M6 11h8"/></svg></a><a href="https://es.pinterest.com/nmacamper/" target="_blank" rel="noopener" data-red="pinterest" aria-label="Noma Camper en Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 21l2.2-9.5M10.6 15c3.6.8 6.4-1.4 6.4-4.6 0-2.8-2.2-4.9-5.1-4.9-3.1 0-5.2 2.2-5.2 4.8 0 1 .4 2 1 2.5"/></svg></a></div></div>
+    <div id="f-packs"><h3>Packs</h3><p><a href="#packs">Pack Litio</a></p><p><a href="#packs">Pack Solar</a></p><p><a href="#packs">Autonomía Total</a></p><p><a href="#packs">Calefacción Webasto</a></p><p><a href="#packs">Agua caliente Truma</a></p></div>
+    <div><h3>Servicios</h3><p><a href="#servicios">Instalaciones eléctricas</a></p><p><a href="#servicios">Equipamiento auxiliar</a></p><p><a href="#servicios">Reparaciones</a></p><p><a href="#servicios">Camiones</a></p><p><a href="#calculadora">Calculadora solar</a></p></div>
+    <div><h3>Visítanos</h3><p id="f-dir">Calle Panaderos, 9 · Pol. Ind. Huerto del Francés</p><p id="f-cp">14500 Puente Genil, Córdoba</p><p><a href="#presupuesto">Contacto</a></p></div>
+  </div>
+  <div class="legal">© <span id="yr">2026</span> Noma Camper · Victron Energy, Redodo, Webasto, Truma, Dometic, Fiamma y Thule son marcas de sus respectivos propietarios.</div>
+</div></footer>
+
+<style>
+.asst{position:fixed;right:22px;bottom:96px;z-index:50;width:min(390px,calc(100vw - 24px));max-height:min(620px,calc(100svh - 130px));display:none;flex-direction:column;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.4);overflow:hidden}
+.asst.on{display:flex}
+.ahead{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--navy);color:#fff}
+.ahead .av{width:40px;height:40px;border-radius:50%;background:var(--gold);display:grid;place-items:center;flex:none}
+.ahead .av svg{width:24px;height:24px;fill:#14100a}
+.ahead b{display:block;font-weight:500}
+.ahead small{color:#9fd8b2;font-size:13px}
+.ahead button{margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:#fff;font-size:26px;cursor:pointer}
+.alog{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--paper)}
+.msg{max-width:88%;padding:10px 14px;border-radius:16px;font-size:15.5px;line-height:1.45;white-space:pre-line}
+.msg.bot{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
+.msg.me{background:var(--gold);color:#14100a;border-bottom-right-radius:4px;align-self:flex-end}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--goldk);background:transparent;color:var(--goldk);font:15px Jost,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.opt.wa{background:var(--wa);border-color:var(--wa);color:#fff;font-weight:500}
+.opt:hover{background:color-mix(in srgb,var(--gold) 15%,transparent)}
+.afoot{padding:10px 12px;border-top:1px solid var(--line);display:flex;gap:8px}
+.afoot a{flex:1;min-height:44px;font-size:15px}
+@media(max-width:760px){.asst{right:12px;bottom:calc(80px + env(safe-area-inset-bottom,0px))}}
+</style>
+<section class="asst" id="asst" aria-label="Asistente de Noma Camper">
+  <div class="ahead"><span class="av"><svg viewBox="0 0 24 24"><path d="M2 19 10 5l4 7 2-3 6 10z"/></svg></span><div><b>Asistente Noma Camper</b><small>Responde al momento</small></div><button type="button" id="a-close" aria-label="Cerrar asistente">×</button></div>
+  <div class="alog" id="alog" aria-live="polite" data-lenis-prevent></div>
+  <div class="afoot"><a class="btn wa" id="a-wa" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+</section>
+
+<style>
+.fab{position:fixed;right:22px;bottom:22px;z-index:40;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.35);transition:transform .2s}
+.fab:hover{transform:scale(1.06)}
+.fab svg{width:30px;height:30px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mbar{display:none}
+@media(max-width:760px){
+ .fab{display:none}
+ body{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
+ .mbar{display:grid;grid-template-columns:1fr 1fr 1.3fr;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#0b1626;border-top:1px solid #24364f;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));gap:8px}
+ .mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:50px;border-radius:12px;text-decoration:none;font:500 15px Jost,sans-serif;color:#fff;background:#16253b}
+ .mbar a.w{background:var(--wa)}
+ .mbar a.p{background:var(--gold);color:#14100a}
+ .mbar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+}
+</style>
+<form name="presupuesto" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="presupuesto"><input type="hidden" name="subject" value="Nueva solicitud de presupuesto · Noma Camper">
+  <input name="nombre"><input name="telefono"><input name="email" type="email"><input name="localidad"><input name="vehiculo"><input name="modelo"><input name="anio"><input name="servicio">
+  <textarea name="detalles"></textarea><input name="cuando"><input name="dias"><input name="horario"><textarea name="resumen"></textarea>
+  <input type="file" name="foto1"><input type="file" name="foto2"><input type="file" name="foto3"><input type="file" name="foto4"><input name="bot-field">
+</form>
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Abrir el asistente de WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1.2-1.2 1.8.8v1.6c-3.6.4-7.6-3.6-7.2-7.2h1.6l.8 1.8z"/></svg></a>
+<nav class="mbar" aria-label="Contacto rápido">
+  <a id="m-tel" href="#"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Llamar</a>
+  <a class="w" id="m-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg>Asistente</a>
+  <a class="p" href="#presupuesto">Presupuesto</a>
+</nav>
+
+<script>
+(async()=>{
+/* Todo el contenido editable está en la carpeta contenido/ y se edita desde Pages CMS */
+const FILES=['empresa','portada','campanas','problemas','packs','servicios','recorrido','trabajos','marcas','zona','faq','trail','calculadora'];
+const D={};
+await Promise.all(FILES.map(async f=>{try{const r=await fetch('contenido/'+f+'.json',{cache:'no-cache'});D[f]=r.ok?await r.json():{}}catch(_){D[f]={}}}));
+const E=D.empresa||{};
+{
+const CONFIG={tel:E.telefono||'',wa:String(E.whatsapp||'').replace(/\D/g,''),email:E.email||''};
+const $=id=>document.getElementById(id);
+const L=v=>Array.isArray(v)?v:[];
+const IMG=p=>String(p||'').replace(/^\/+/,'');
+const T=(id,v)=>{const el=document.getElementById(id);if(el&&v!=null&&v!=='')el.textContent=v};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const eur=n=>num(n)+' €';
+const waLink=t=>'https://wa.me/'+CONFIG.wa+(t?'?text='+encodeURIComponent(t):'');
+let goPack=()=>{};
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let lenis=null;
+const scrollToEl=(el,where)=>{if(!el)return;const r=el.getBoundingClientRect();let y=r.top+scrollY-(where==='center'?(innerHeight-r.height)/2:80);if(lenis)lenis.scrollTo(y,{duration:1.2});else scrollTo({top:y,behavior:reduce?'auto':'smooth'})};
+const FORMS_ON=/netlify\.app$|nomacamper\./.test(location.hostname);
+
+/* Campaña de temporada según el mes */
+const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const SEASONS=L((D.campanas||{}).campanas).map(c=>({m:L(c.meses).map(x=>MES.indexOf(String(x).slice(0,3).toLowerCase())),t:c.texto||'',p:c.pack||'',l:c.enlace||''}));
+const se=SEASONS.find(s=>s.m.includes(new Date().getMonth()));
+if(se&&se.t)$('season').innerHTML=`${esc(se.t)} ${se.l?`<a href="#presupuesto" data-pack="${esc(se.p)}">${esc(se.l)}</a>`:''}`;else $('season').remove();
+
+/* Leyenda del corte */
+const PARTS=[
+ {n:'Placas solares',d:'Rígidas o flexibles',x:385,y:80,pack:'Pack Solar'},
+ {n:'Batería Redodo',d:'Litio LiFePO4',x:268,y:220,pack:'Pack Litio'},
+ {n:'Equipos Victron',d:'Inversor, MPPT, DC-DC, GX',x:420,y:178,pack:'Pack Autonomía Total'},
+ {n:'Calefacción Webasto',d:'Diésel, sin bombonas',x:607,y:226,pack:'Calefacción Webasto'},
+ {n:'Agua caliente Truma',d:'Therme o Combi',x:718,y:200,pack:'Agua caliente Truma'},
+ {n:'Claraboya y toldo',d:'Dometic, Fiamma',x:760,y:80,pack:'Equipamiento y accesorios'}];
+$('marks').innerHTML=PARTS.map((p,i)=>`<g><circle cx="${p.x}" cy="${p.y}" r="18" fill="#d6b47e" stroke="#0b1626" stroke-width="3"/><text x="${p.x}" y="${p.y+7}" fill="#14100a">${i+1}</text></g>`).join('');
+$('legend').innerHTML=PARTS.map((p,i)=>`<a href="#packs" data-pack="${esc(p.pack)}"><i>${i+1}</i><span><b>${esc(p.n)}</b>${esc(p.d)}</span></a>`).join('');
+const cut=$('cutsvg'),mq=matchMedia('(max-width:600px)');
+const fitCut=()=>cut.setAttribute('viewBox',mq.matches?'180 50 640 300':'0 0 1200 430');
+fitCut();mq.addEventListener('change',fitCut);
+
+/* Packs (precios de demostración) */
+const PACKS=L((D.packs||{}).packs).filter(p=>p&&p.nombre).map(p=>({n:p.nombre,b:p.marcas||'',p:+p.precio||0,u:p.despues_del_precio||'',f:p.etiqueta||'',i:L(p.incluye),img:p.imagen||''}));
+$('packlist').innerHTML=PACKS.map(p=>`<article class="pack${p.f?' top3':''}">${p.img?`<img class="pimg" src="${esc(IMG(p.img))}" alt="${esc(p.n)}" loading="lazy">`:''}${p.f?`<span class="flag">${esc(p.f)}</span>`:''}<h3>${esc(p.n)}</h3><p class="brandl">${esc(p.b)}</p><div class="price">${p.p?`<small>desde</small><b>${eur(p.p)}</b>`:''}${p.u?`<small>${esc(p.u)}</small>`:''}</div><ul>${p.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn${p.f?'':' ghost'}" href="#presupuesto" data-pack="${esc(p.n)}">Pedir este pack</a></article>`).join('');
+
+/* Servicios */
+const ic={bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',fire:'<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 2 1 3 3 3 5"/>',drop:'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',wrench:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/>',truck:'<path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>'};
+const ICN={rayo:'bolt',sol:'sun',llama:'fire',gota:'drop',llave:'wrench',camion:'truck'};
+const SVCS=L((D.servicios||{}).servicios).map(v=>[ICN[v.icono]||'bolt',v.titulo||'',v.texto||'',L(v.etiquetas)]);
+$('svcs').innerHTML=SVCS.map(s=>`<article class="svc"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[s[0]]}</svg><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><ul>${s[3].map(t=>`<li>${esc(t)}</li>`).join('')}</ul></article>`).join('');
+
+/* Antes / después */
+{let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;const cols=['#c33','#222','#d9b400','#3a6fd6','#c33','#222'];let h='';
+ for(let i=0;i<26;i++){const x1=110+r()*170,y1=300,x2=470+r()*230,y2=120+r()*260;h+=`<path d="M${x1|0} ${y1}C${(200+r()*400)|0} ${(60+r()*400)|0} ${(150+r()*500)|0} ${(60+r()*420)|0} ${x2|0} ${y2|0}" stroke="${cols[i%6]}" stroke-width="${(3+r()*4).toFixed(1)}"/>`}
+ $('mess').innerHTML=h;
+ $('cmpr').addEventListener('input',e=>$('cmp').style.setProperty('--x',e.target.value+'%'))}
+
+/* Calculadora solar con precio */
+const APPS=[{n:'Nevera de compresor',wh:450,on:1},{n:'Luces LED',wh:90,on:1},{n:'Móviles',wh:30,on:1},{n:'Bomba de agua',wh:20,on:1},{n:'Portátil',wh:180,on:1},{n:'Calefacción diésel',wh:120,on:0},{n:'Ventilador de techo',wh:100,on:0},{n:'TV 12 V',wh:80,on:0},{n:'Cafetera o microondas',wh:250,on:0,big:1}];
+const K=D.calculadora||{};const kv=(k,d)=>Number.isFinite(+K[k])&&K[k]!==''?+K[k]:d;
+const BATS=(L(K.baterias).length?L(K.baterias):[{ah:100,nombre:'Redodo LiFePO4 12 V 100 Ah',precio:340},{ah:200,nombre:'Redodo LiFePO4 12 V 200 Ah',precio:620},{ah:300,nombre:'Redodo LiFePO4 12 V 300 Ah',precio:890}]).map(b=>[+b.ah,b.nombre,+b.precio]).sort((a,b)=>a[0]-b[0]);
+let hsp=5.5,summary='';
+$('chips').innerHTML=APPS.map((a,i)=>`<button type="button" class="chip" data-i="${i}" aria-pressed="${!!a.on}">${a.n} <small>${a.wh} Wh</small></button>`).join('');
+const calc=()=>{
+ const sel=APPS.filter(a=>a.on),wh=sel.reduce((t,a)=>t+a.wh,0),days=+$('dias').value;
+ $('diasv').textContent=days;
+ if(!wh){$('kit').innerHTML='<li><span>Marca algún aparato para calcular</span><span></span></li>';$('tot').textContent='—';$('fill').style.width='0%';$('pct').textContent='';summary='';return}
+ const need=wh*days/(12.8*0.9),bat=BATS.find(b=>b[0]>=need)||BATS[BATS.length-1];
+ const w=Math.max(200,Math.ceil(wh/(hsp*0.75)/200)*200),np=w/200;
+ const mppt=w<=400?['Victron SmartSolar MPPT 100/30',kv('precio_mppt_100_30',170)]:['Victron SmartSolar MPPT 100/50',kv('precio_mppt_100_50',260)];
+ const dc=bat[0]>=200?['Victron Orion-Tr Smart 12/12-30',kv('precio_orion_30',260)]:['Victron Orion-Tr Smart 12/12-18',kv('precio_orion_18',210)];
+ const inv=sel.some(a=>a.big)?['Victron MultiPlus-II 12/3000 (inversor-cargador)',kv('precio_multiplus_3000',1290)]:sel.some(a=>a.n==='Portátil'||a.n==='TV 12 V')?['Victron Phoenix 12/500 (inversor)',kv('precio_phoenix_500',290)]:null;
+ const items=[[bat[1],bat[2]],[`${np} placa${np>1?'s':''} solar${np>1?'es':''} de 200 W`,np*kv('precio_placa_200w',160)],mppt,dc,['Victron SmartShunt (monitor)',kv('precio_smartshunt',140)]];
+ if(inv)items.push(inv);
+ const mat=items.reduce((t,x)=>t+x[1],0),extra=mat*kv('material_extra_porcentaje',12)/100,labor=kv('mano_obra_base',280)+items.length*kv('mano_obra_por_equipo',90),tot=mat+extra+labor;
+ const lo=Math.round(tot*0.92/10)*10,hi=Math.round(tot*1.1/10)*10;
+ const p=Math.min(100,Math.round(wh/(bat[0]*12.8*0.9)*100));
+ $('fill').style.width=Math.max(4,p)+'%';
+ $('pct').textContent=`${num(wh)} Wh al día: el ${p} % de la batería`;
+ $('kit').innerHTML=items.map(x=>`<li><span>${esc(x[0])}</span></li>`).join('')+`<li><span>Cableado, protecciones e instalación</span></li>`;
+ $('tot').textContent=`${eur(lo)} – ${eur(hi)}`;
+ summary=`Calculadora solar: ${wh} Wh/día (${sel.map(a=>a.n).join(', ')}), ${days} días de autonomía, ${hsp>4?'uso en verano':'uso todo el año'}.\nPropuesta: ${items.map(x=>x[0]).join('; ')}.\nPrecio orientativo: ${eur(lo)} – ${eur(hi)}.`;
+};
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const a=APPS[+b.dataset.i];a.on=a.on?0:1;b.setAttribute('aria-pressed',!!a.on);calc()});
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{hsp=+b.dataset.hsp;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));calc()}));
+$('dias').addEventListener('input',calc);
+calc();
+
+/* Zona de servicio */
+const KM=L((D.zona||{}).ciudades).map(c=>[c.ciudad||'',+c.km||0,c.tiempo||'']);const KMX=Math.max(1,...KM.map(k=>k[1]));
+$('km').innerHTML=KM.map(k=>`<div><span>${esc(k[0])}</span><i style="width:${Math.round(k[1]/KMX*100)}%"></i><span>≈ ${k[1]} km${k[2]?' · '+esc(k[2]):''}</span></div>`).join('');
+
+/* Preguntas frecuentes */
+const FAQ=L((D.faq||{}).preguntas).filter(q=>q&&q.pregunta).map(q=>[q.pregunta,q.respuesta||'']);
+$('faq').innerHTML=FAQ.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+
+/* Textos e imágenes del resto de la web */
+{
+const P=D.portada||{};
+if(P.titulo){$('p-titulo').innerHTML=`${esc(P.titulo)}${P.palabra_dorada?` <b>${esc(P.palabra_dorada)}</b>`:''}`}
+T('p-sub',P.subtitulo);T('p-b1',P.boton_principal);T('p-b2',P.boton_secundario);T('fin-titulo',P.cierre_titulo);T('fin-texto',P.cierre_texto);
+const PR=D.problemas||{};T('pr-titulo',PR.titulo);T('pr-texto',PR.texto);
+if(L(PR.problemas).length)$('probs').innerHTML=L(PR.problemas).map(x=>`<a class="prob" href="#packs" data-pack="${esc(x.pack)}"><h3>${esc(x.titulo)}</h3><p>${esc(x.texto)}</p>${x.enlace?`<span>${esc(x.enlace)}</span>`:''}</a>`).join('');
+const PK=D.packs||{};T('pk-titulo',PK.titulo);T('pk-texto',PK.texto);T('pk-nota',PK.nota);
+if(L(PK.tarifas).length)$('rates').innerHTML=L(PK.tarifas).map(r=>`<span>${esc(r.texto)} <b>${esc(r.valor)}</b></span>`).join('');
+const SV=D.servicios||{};T('sv-titulo',SV.titulo);T('sv-texto',SV.texto);
+const TR=D.trabajos||{};T('tr-titulo',TR.titulo);T('tr-texto',TR.texto);
+if(L(TR.puntos).length)$('tr-puntos').innerHTML=L(TR.puntos).map(t=>`<li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg><span>${esc(t)}</span></li>`).join('');
+if(TR.pie){let h=esc(TR.pie);[['Instagram',E.instagram],['TikTok',E.tiktok],['Facebook',E.facebook],['Pinterest',E.pinterest]].forEach(([w,u])=>{if(u)h=h.replace(w,`<a href="${esc(u)}" target="_blank" rel="noopener">${w}</a>`)});$('tr-pie').innerHTML=h}
+if(TR.foto_antes&&TR.foto_despues){const svgs=$('cmp').querySelectorAll('svg');svgs[0].outerHTML=`<img src="${esc(IMG(TR.foto_antes))}" alt="Antes">`;svgs[1].outerHTML=`<img class="after" src="${esc(IMG(TR.foto_despues))}" alt="Después">`}
+const GL=L(TR.galeria).filter(g=>g&&g.foto);
+if(GL.length){$('galeria').hidden=false;T('gl-titulo',TR.galeria_titulo);$('gal').innerHTML=GL.map(g=>`<figure><img src="${esc(IMG(g.foto))}" alt="${esc(g.titulo||'Trabajo de Noma Camper')}" loading="lazy">${g.titulo||g.texto?`<figcaption>${g.titulo?`<b>${esc(g.titulo)}</b>`:''}${g.texto?`<span>${esc(g.texto)}</span>`:''}</figcaption>`:''}</figure>`).join('');
+ const lb=$('lb');$('gal').addEventListener('click',e=>{const i=e.target.closest('img');if(!i)return;lb.querySelector('img').src=i.src;lb.querySelector('img').alt=i.alt;lb.classList.add('on')});lb.addEventListener('click',()=>lb.classList.remove('on'));document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')})}
+const MC=D.marcas||{};T('mc-titulo',MC.titulo);T('mc-texto',MC.texto);
+if(L(MC.marcas).length){$('brands').innerHTML=L(MC.marcas).map(m=>`<div>${esc(m.nombre)}${m.uso?`<small>${esc(m.uso)}</small>`:''}</div>`).join('')}
+if(L(MC.ventajas).length)$('whys').innerHTML=L(MC.ventajas).map(v=>`<div><h3>${esc(v.titulo)}</h3><p>${esc(v.texto)}</p></div>`).join('');
+const TL=D.trail||{};T('tl-titulo',TL.titulo);T('tl-texto',TL.texto);T('tl-pie',TL.pie);T('tl-boton',TL.boton);if(TL.imagen)$('tl-img').src=IMG(TL.imagen);
+if(L(TL.puntos).length){const ics=[...$('tl-puntos').querySelectorAll('svg')].map(x=>x.outerHTML);$('tl-puntos').innerHTML=L(TL.puntos).map((p,i)=>`<li>${ics[i%ics.length]||''}<span><b>${esc(p.titulo)}</b> ${esc(p.texto)}</span></li>`).join('')}
+const ZN=D.zona||{};T('z-titulo',ZN.titulo);T('z-texto',ZN.texto);
+T('a-nombre',E.nombre);T('a-dir',E.direccion);T('a-cp',E.cp_ciudad);T('f-dir',E.direccion);T('f-cp',E.cp_ciudad);T('f-desc',E.descripcion_pie);
+if(E.mapa)$('a-mapa').href=E.mapa;if(E.resenas_google)$('a-resenas').href=E.resenas_google;
+document.querySelectorAll('[data-red]').forEach(a=>{const u=E[a.dataset.red];if(u)a.href=u;else a.remove()});
+if(PACKS.length)$('f-packs').innerHTML='<h3>Packs</h3>'+PACKS.slice(0,5).map(p=>`<p><a href="#packs" data-pack="${esc(p.n)}">${esc(p.n)}</a></p>`).join('');
+}
+
+/* Contacto directo */
+['c-wa','f-wa'].forEach(id=>$(id).href=waLink('Hola, quería información sobre vuestros servicios.'));
+$('c-wa').querySelector('span').textContent='WhatsApp '+CONFIG.tel;
+['c-tel','m-tel'].forEach(id=>$(id).href='tel:+34'+CONFIG.tel.replace(/\s/g,''));
+$('c-tel').querySelector('span').textContent=CONFIG.tel;
+if(CONFIG.email){$('c-mail').href='mailto:'+CONFIG.email;$('c-mail').querySelector('span').textContent=CONFIG.email}else{$('c-mail').remove();$('w-mail').remove()}
+
+/* Asistente de presupuesto */
+const OPTS={
+ veh:[['Autocaravana','Perfilada, capuchina o integral'],['Camper','Furgoneta camperizada'],['Caravana',''],['Camión','O vehículo industrial'],['Otro vehículo','']],
+ srv:PACKS.map(p=>[p.n,'desde '+eur(p.p)]).concat([['Instalación a medida','Calculadora o proyecto propio'],['Información sobre NÖMA Trail','Nuestra autocaravana'],['Otro','Cuéntanoslo en el siguiente paso']]),
+ urg:[['Lo antes posible',''],['Este mes',''],['Sin prisa','Cuando haya hueco']],
+ dias:[['L',''],['M',''],['X',''],['J',''],['V',''],['S','']],
+ fran:[['Mañana',''],['Tarde',''],['Me da igual','']]};
+const multi={dias:1};
+let st={step:1,veh:'',srv:'',urg:'',dias:[],fran:'',modelo:'',anio:'',desc:'',nombre:'',tel:'',email:'',pueblo:''};
+let fotos=[];
+try{const d=JSON.parse(localStorage.getItem('noma-presu')||'null');if(d&&typeof d==='object')st={...st,...d,step:1}}catch(_){}
+const save=()=>{try{localStorage.setItem('noma-presu',JSON.stringify(st))}catch(_){}};
+const FIELDS=['modelo','anio','desc','nombre','tel','email','pueblo'];
+FIELDS.forEach(k=>{const el=$('w-'+k);el.value=st[k]||'';el.addEventListener('input',()=>{st[k]=el.value;save()})});
+const drawTiles=()=>document.querySelectorAll('.tiles[data-k]').forEach(t=>{const k=t.dataset.k;t.innerHTML=OPTS[k].map(o=>{const on=multi[k]?st[k].includes(o[0]):st[k]===o[0];return `<button type="button" class="tile" data-v="${esc(o[0])}" aria-pressed="${on}">${esc(o[0])}${o[1]?`<small>${esc(o[1])}</small>`:''}</button>`}).join('')});
+document.querySelectorAll('.tiles[data-k]').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('.tile');if(!b)return;const k=t.dataset.k,v=b.dataset.v;
+ if(multi[k])st[k]=st[k].includes(v)?st[k].filter(x=>x!==v):[...st[k],v];else st[k]=v;
+ save();drawTiles();$('werr').textContent='';
+ if(!multi[k]&&(k==='veh'||k==='srv'))setTimeout(()=>go(1),180)}));
+const TOTAL=5;
+const show=()=>{document.querySelectorAll('.step').forEach(s=>s.classList.toggle('on',+s.dataset.s===st.step));
+ $('prog').innerHTML=Array.from({length:TOTAL},(_,i)=>`<i class="${i<Math.min(st.step,TOTAL)?'on':''}"></i>`).join('');
+ $('stepn').textContent=st.step<=TOTAL?`Paso ${st.step} de ${TOTAL}`:'Último paso: enviar';
+ $('w-back').style.visibility=st.step>1?'visible':'hidden';
+ $('w-next').style.display=st.step>TOTAL?'none':'';
+ $('w-next').textContent=st.step===TOTAL?'Ver mi solicitud':'Siguiente';
+ if(st.step>TOTAL)build()};
+const need={1:()=>st.veh?'':'Elige el tipo de vehículo.',2:()=>st.srv?'':'Elige qué necesitas.',3:()=>'',4:()=>st.urg?'':'Dinos para cuándo lo necesitas.',5:()=>(st.nombre.trim()&&st.tel.replace(/\D/g,'').length>=9)?'':'Escribe tu nombre y un teléfono de 9 cifras.'};
+const go=d=>{if(d>0&&need[st.step]){const m=need[st.step]();if(m){$('werr').textContent=m;return}}
+ $('werr').textContent='';st.step=Math.max(1,Math.min(TOTAL+1,st.step+d));show();
+ const r=$('wizbox').getBoundingClientRect();if(r.top<70||r.top>innerHeight*.5)scrollToEl($('wizbox'))};
+$('w-next').addEventListener('click',()=>go(1));$('w-back').addEventListener('click',()=>go(-1));
+const build=()=>{
+ const L=[`Hola, soy ${st.nombre.trim()}${st.pueblo.trim()?' ('+st.pueblo.trim()+')':''}.`,`Vehículo: ${st.veh}${st.modelo.trim()?' · '+st.modelo.trim():''}${st.anio.trim()?' · '+st.anio.trim():''}`,`Servicio: ${st.srv}`];
+ if(st.desc.trim())L.push('','Detalles: '+st.desc.trim());
+ L.push('',`Cuándo: ${st.urg}${st.dias.length?' · días: '+st.dias.join(', '):''}${st.fran?' · '+st.fran.toLowerCase():''}`,`Teléfono: ${st.tel.trim()}${st.email.trim()?' · '+st.email.trim():''}`);
+ if(fotos.length)L.push('',`Tengo ${fotos.length} foto${fotos.length>1?'s':''} para enviaros.`);
+ const txt=L.join('\n');
+ $('sum').textContent=txt;$('w-send').href=waLink(txt);
+ if($('w-mail'))$('w-mail').href='mailto:'+CONFIG.email+'?subject='+encodeURIComponent('Presupuesto Noma Camper: '+st.srv)+'&body='+encodeURIComponent(txt);
+ $('w-fhint').textContent=fotos.length?(FORMS_ON?`Con «Enviar solicitud» tus ${fotos.length} foto${fotos.length>1?'s':''} van incluidas. Por WhatsApp tendrás que adjuntarlas con el clip.`:`Al abrirse WhatsApp, adjunta tus ${fotos.length} foto${fotos.length>1?'s':''} con el clip.`):'';
+ $('w-submit').style.display=FORMS_ON?'':'none';$('w-status').textContent='';$('w-submit').disabled=false;$('w-submit').textContent='Enviar solicitud';
+ $('w-copy').textContent='Copiar texto'};
+$('w-copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('sum').textContent);$('w-copy').textContent='Copiado'}catch(_){$('w-copy').textContent='Selecciona el texto y cópialo'}});
+const drawThumbs=()=>{$('thumbs').innerHTML=fotos.map((f,i)=>`<div><img src="${f.u}" alt="Foto ${i+1}"><button type="button" data-i="${i}" aria-label="Quitar foto ${i+1}">×</button></div>`).join('')};
+const addFiles=list=>{[...list].filter(f=>f.type.startsWith('image/')).slice(0,8-fotos.length).forEach(f=>fotos.push({u:URL.createObjectURL(f),f}));drawThumbs()};
+$('w-fotos').addEventListener('change',e=>{addFiles(e.target.files);e.target.value=''});
+const drop=document.querySelector('.drop');
+drop.addEventListener('dragover',e=>e.preventDefault());
+drop.addEventListener('drop',e=>{e.preventDefault();addFiles(e.dataTransfer.files)});
+$('thumbs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const [f]=fotos.splice(+b.dataset.i,1);URL.revokeObjectURL(f.u);drawThumbs()});
+drawTiles();show();
+
+/* Botones que eligen un pack y llevan al presupuesto */
+goPack=pk=>{if(!pk)return;
+ if(pk==='Información sobre NÖMA Trail'&&!st.desc)st.desc='Me gustaría recibir novedades sobre la autocaravana NÖMA Trail.';
+ st.srv=pk;st.step=st.veh?3:1;save();FIELDS.forEach(k=>$('w-'+k).value=st[k]||'');drawTiles();show()};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pack]');if(!a)return;
+ if(a.getAttribute('href')==='#packs'){const card=[...document.querySelectorAll('.pack h3')].find(h=>h.textContent===a.dataset.pack);if(card){e.preventDefault();e.stopPropagation();scrollToEl(card.closest('.pack'),'center')}return}
+ goPack(a.dataset.pack)});
+$('calc-go').addEventListener('click',()=>{if(!summary)return;st.desc=summary;goPack('Instalación a medida')});
+$('yr').textContent=new Date().getFullYear();
+
+/* Envío real a Netlify Forms (solo en la web publicada) */
+{
+const shrink=f=>new Promise(res=>{const img=new Image();img.onload=()=>{const k=Math.min(1,1600/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);c.toBlob(b=>res(b||f),'image/jpeg',.8)};img.onerror=()=>res(f);img.src=URL.createObjectURL(f)});
+$('w-submit').addEventListener('click',async()=>{
+ const btn=$('w-submit'),out=$('w-status');btn.disabled=true;btn.textContent='Enviando…';out.textContent='';
+ try{
+  const fd=new FormData();
+  const put=(k,v)=>fd.append(k,v||'');
+  put('form-name','presupuesto');put('subject',`Presupuesto: ${st.srv} · ${st.nombre.trim()}`);put('bot-field','');
+  put('nombre',st.nombre.trim());put('telefono',st.tel.trim());put('email',st.email.trim());put('localidad',st.pueblo.trim());
+  put('vehiculo',st.veh);put('modelo',st.modelo.trim());put('anio',st.anio.trim());put('servicio',st.srv);put('detalles',st.desc.trim());
+  put('cuando',st.urg);put('dias',st.dias.join(', '));put('horario',st.fran);put('resumen',$('sum').textContent);
+  let i=0;for(const ph of fotos.slice(0,4)){i++;const b=await shrink(ph.f);fd.append('foto'+i,b,`foto${i}.jpg`)}
+  const r=await fetch('/',{method:'POST',body:fd});
+  if(!r.ok)throw new Error(r.status);
+  btn.textContent='Enviada';out.textContent='¡Solicitud recibida! Te contestamos con precio y fecha lo antes posible.';
+  try{localStorage.removeItem('noma-presu')}catch(_){}
+ }catch(err){btn.disabled=false;btn.textContent='Reintentar';out.textContent='No se ha podido enviar. Inténtalo de nuevo o mándanosla por WhatsApp.'}
+});
+}
+
+/* Animaciones de lujo */
+{
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+/* Intro */
+const de=document.documentElement;
+if(de.classList.contains('intro')){const end=()=>{de.classList.remove('intro');try{sessionStorage.setItem('noma-intro','1')}catch(_){}};const it=setTimeout(end,2700);$('intro').addEventListener('click',()=>{clearTimeout(it);end()})}
+/* Barra de progreso y menú que se esconde */
+const top=document.querySelector('.top'),pbar=$('pbar');let lastY=scrollY;
+const onScroll=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;pbar.style.transform=`scaleX(${h>0?y/h:0})`;
+ if(Math.abs(y-lastY)>6){top.classList.toggle('hide',y>lastY&&y>500&&!$('asst').classList.contains('on'));lastY=y}};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* Apariciones al llegar */
+const count=b=>{const to=+b.dataset.v;if(!to)return;const t0=performance.now(),d=1100;const step=n=>{const k=Math.min(1,(n-t0)/d),e=1-(1-k)**3;b.textContent=eur(to*e);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+PACKS.forEach((p,i)=>{const b=document.querySelectorAll('.pack .price b')[i];if(b)b.dataset.v=p.p});
+if('IntersectionObserver' in window&&!reduce){
+ const els=document.querySelectorAll('.shead,.prob,.pack,.svc,.rates,.stop,.brands,.whys>div,.ba>div,.calc>div,.trail>*,.place>div,.wiz>div,.final>*');
+ els.forEach(el=>{el.classList.add('rv');const sib=[...el.parentElement.children].filter(x=>x.classList.contains('rv'));el.style.transitionDelay=Math.min(sib.indexOf(el),5)*90+'ms'});
+ const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;en.target.classList.add('in');const b=en.target.querySelector('.price b');if(b)count(b);io.unobserve(en.target)}),{rootMargin:'0px 0px -8% 0px',threshold:.12});
+ els.forEach(el=>io.observe(el));
+}
+/* Tarjetas con brillo dorado e inclinación */
+if(fine&&!reduce){
+ document.querySelectorAll('.pack,.prob,.svc').forEach(c=>{c.classList.add('tilt');
+  c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--ry',((x-.5)*7).toFixed(2)+'deg');c.style.setProperty('--rx',((.5-y)*7).toFixed(2)+'deg');c.style.setProperty('--gx',x*100+'%');c.style.setProperty('--gy',y*100+'%');c.style.setProperty('--ga','22%')});
+  c.addEventListener('pointerleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg');c.style.setProperty('--ga','0%')})});
+ document.querySelectorAll('.hero .btn,.final .btn,#historia .btn,.top .btn').forEach(b=>{
+  b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.translate=`${((e.clientX-r.left)/r.width-.5)*10}px ${((e.clientY-r.top)/r.height-.5)*8}px`});
+  b.addEventListener('pointerleave',()=>{b.style.translate='0 0'})});
+}
+/* Recorrido de la autocaravana */
+const H=$('historia'),svg=$('storysvg'),pans=[...H.querySelectorAll('.panel')],dots=[...$('dots').querySelectorAll('button')];
+L((D.recorrido||{}).pasos).forEach((st,i)=>{const p=pans[i];if(!p||!st)return;const h=p.querySelector('h3'),t=p.querySelector('h3+p'),pp=p.querySelector('.pp');if(st.titulo)h.textContent=st.titulo;if(st.texto&&t)t.textContent=st.texto;if(pp){pp.textContent=st.precio||'';pp.hidden=!st.precio}});
+const VB=['0 0 1200 430','250 40 480 172','150 180 300 108','200 130 480 172','490 185 300 108','600 180 300 108','560 40 360 129','0 0 1200 430'];
+let cur=-1;
+const DUR=[3200,4200,4200,4600,4200,4200,4200,3600];
+const setStep=i=>{if(i===cur)return;cur=i;H.dataset.step=i;pans.forEach((p,k)=>p.classList.toggle('on',k===i));
+ dots.forEach((d,k)=>{d.classList.toggle('done',k<i);d.classList.remove('now');d.setAttribute('aria-current',k===i?'step':'false')});
+ const d=dots[i];if(d){H.style.setProperty('--dur',DUR[i]+'ms');void d.offsetWidth;d.classList.add('now')}zoom(VB[i])};
+const num4=v=>v.split(' ').map(Number);let anim=0,vbNow=num4(VB[0]);
+const zoom=v=>{const from=vbNow.slice(),to=num4(v),t0=performance.now(),d=reduce?0:900;cancelAnimationFrame(anim);
+ const tick=n=>{const k=d?Math.min(1,(n-t0)/d):1,e=k<.5?4*k*k*k:1-(-2*k+2)**3/2;vbNow=from.map((a,j)=>a+(to[j]-a)*e);svg.setAttribute('viewBox',vbNow.map(x=>x.toFixed(1)).join(' '));if(k<1)anim=requestAnimationFrame(tick)};anim=requestAnimationFrame(tick)};
+if(!reduce){
+ H.classList.add('live');
+ let timer=0,left=0,startT=0,userPaused=false,visible=true;
+ const schedule=ms=>{clearTimeout(timer);startT=performance.now();left=ms;timer=setTimeout(()=>{go((cur+1)%VB.length)},ms)};
+ const go=i=>{setStep(i);if(running())schedule(DUR[i]);else left=DUR[i]};
+ const running=()=>!userPaused&&visible;
+ const pause=()=>{if(!timer)return;clearTimeout(timer);timer=0;left=Math.max(0,left-(performance.now()-startT));H.classList.add('paused')};
+ const resume=()=>{if(!running()||timer)return;H.classList.remove('paused');schedule(left||DUR[cur])};
+ const ppi=$('ppi'),pp=$('pp');
+ const drawPP=()=>{ppi.innerHTML=userPaused?'<path d="M4 2.5v11l9-5.5z"/>':'<rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/>';pp.setAttribute('aria-label',userPaused?'Reproducir el recorrido':'Pausar el recorrido')};
+ pp.addEventListener('click',()=>{userPaused=!userPaused;drawPP();userPaused?pause():resume()});
+ dots.forEach((d,k)=>d.addEventListener('click',()=>{clearTimeout(timer);timer=0;go(k);if(!running())H.classList.add('paused')}));
+ if('IntersectionObserver' in window){new IntersectionObserver(es=>{visible=es[0].isIntersecting;visible?resume():pause()},{threshold:.35}).observe(H)}
+ document.addEventListener('visibilitychange',()=>{visible=!document.hidden;visible?resume():pause()});
+ cur=-1;setStep(0);schedule(DUR[0]);
+}
+}
+
+/* Asistente: respuestas predefinidas que terminan en WhatsApp */
+{
+const log=$('alog'),panel=$('asst');
+const add=(t,who)=>{const d=document.createElement('div');d.className='msg '+who;d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight};
+const opts=list=>{const w=document.createElement('div');w.className='opts';
+ list.forEach(o=>{const el=document.createElement(o.wa||o.href?'a':'button');el.className='opt'+(o.wa?' wa':'');el.textContent=o.t;
+  if(o.wa){el.href=waLink(o.wa);el.target='_blank';el.rel='noopener'}
+  else if(o.href){el.href=o.href;if(o.ext){el.target='_blank';el.rel='noopener'}else el.addEventListener('click',()=>panel.classList.remove('on'))}
+  else{el.type='button';el.addEventListener('click',()=>{w.remove();add(o.t,'me');setTimeout(()=>o.go(),250)})}
+  w.appendChild(el)});
+ log.appendChild(w);log.scrollTop=log.scrollHeight};
+const home={t:'Volver al inicio',go:()=>start(true)};
+const days=()=>{const out=[];const d=new Date();while(out.length<8){d.setDate(d.getDate()+1);const wd=d.getDay();if(wd&&wd<6)out.push(new Date(d))}return out};
+const fmtD=d=>d.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+const cita={};
+const flows={
+ cita(){add('¡Vamos a ello! ¿Para qué servicio quieres la cita?','bot');opts(PACKS.map(p=>({t:p.n,go:()=>{cita.s=p.n;flows.dia()}})).concat([{t:'Otro trabajo',go:()=>{cita.s='otro trabajo';flows.dia()}}]))},
+ dia(){add('¿Qué día te vendría bien traer el vehículo?','bot');opts(days().map(d=>({t:fmtD(d),go:()=>{cita.d=fmtD(d);flows.fran()}})))},
+ fran(){add('¿Mejor por la mañana o por la tarde?','bot');opts(['Por la mañana','Por la tarde'].map(f=>({t:f,go:()=>{cita.f=f.toLowerCase();flows.fin()}})))},
+ fin(){add(`Perfecto: cita para ${cita.s}, el ${cita.d} ${cita.f}.\nEnvíanos la solicitud por WhatsApp y te confirmamos la hora exacta.`,'bot');
+  opts([{t:'Confirmar cita por WhatsApp',wa:`Hola, quiero pedir cita en el taller para: ${cita.s}.\nDía preferido: ${cita.d}, ${cita.f}.\nMi vehículo es: `},home])},
+ precios(){add(PACKS.map(p=>`${p.n}: desde ${eur(p.p)}`).join('\n')+'\n\nIncluyen material e instalación. El precio exacto depende de tu vehículo.','bot');
+  opts([{t:'Pedir cita',go:flows.cita},{t:'Calcular mi instalación solar',href:'#calculadora'},{t:'Ver detalle de los packs',href:'#packs'},home])},
+ averia(){add('Cuéntanos qué falla y, si puedes, mándanos fotos o un vídeo: así te damos precio antes de verlo.\nEl diagnóstico parte de 45 €.','bot');
+  opts([{t:'Contar la avería por WhatsApp',wa:'Hola, tengo una avería en mi vehículo.\nVehículo (marca, modelo y año): \nQué falla: '},home])},
+ dudas(){add('Estas son las dudas más habituales. Elige una:','bot');
+  opts(FAQ.slice(0,7).map(f=>({t:f[0],go:()=>{add(f[1],'bot');opts([{t:'Otra duda',go:flows.dudas},{t:'Preguntar por WhatsApp',wa:'Hola, tengo una duda: '},home])}})))},
+ donde(){add(`Estamos en ${E.direccion||''}, ${E.cp_ciudad||''}.`,'bot');
+  opts([{t:'Cómo llegar',href:E.mapa||'#taller',ext:!!E.mapa},{t:'Pedir cita',go:flows.cita},home])},
+ humano(){add(`Te atendemos personalmente por WhatsApp o en el ${CONFIG.tel}.`,'bot');
+  opts([{t:'Abrir WhatsApp',wa:'Hola, quería hablar con vosotros.'},{t:'Llamar',href:'tel:+34'+CONFIG.tel.replace(/\s/g,''),ext:1},home])}};
+const start=again=>{add(again?'¿En qué más te ayudo?':'¡Hola! Soy el asistente de Noma Camper. ¿En qué te ayudo?','bot');
+ opts([{t:'Pedir cita en el taller',go:flows.cita},{t:'Precios de los packs',go:flows.precios},{t:'Tengo una avería',go:flows.averia},{t:'Dudas sobre litio y solar',go:flows.dudas},{t:'¿Dónde estáis?',go:flows.donde},{t:'Hablar con una persona',go:flows.humano},...(E.instagram?[{t:'Ver nuestros trabajos',href:E.instagram,ext:1}]:[])])};
+let started=false;
+const open=e=>{e.preventDefault();panel.classList.toggle('on');if(!started){started=true;start(false)}};
+['fab','m-wa'].forEach(id=>$(id).addEventListener('click',open));
+$('a-close').addEventListener('click',()=>panel.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')panel.classList.remove('on')});
+$('a-wa').href=waLink('Hola, quería información sobre vuestros servicios.');
+}
+}
+})();
+</script>
+</body>
+</html>

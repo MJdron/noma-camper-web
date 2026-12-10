@@ -1,0 +1,52 @@
+{
+  "pasos": [
+    {
+      "pieza": "Inicio (vista completa)",
+      "titulo": "Así queda tu autocaravana",
+      "texto": "Recorremos una instalación completa, pieza a pieza, tal y como la montamos en el taller.",
+      "precio": ""
+    },
+    {
+      "pieza": "Placas solares",
+      "titulo": "Placas solares",
+      "texto": "Hasta 400 W en el techo, con soportes y pasacables estancos bien sellados. Cargan la batería aunque pases días parado.",
+      "precio": "Pack Solar desde 890 €"
+    },
+    {
+      "pieza": "Batería",
+      "titulo": "Batería de litio Redodo",
+      "texto": "LiFePO4 con BMS integrado: el doble de energía útil que una de plomo, la mitad de peso y miles de ciclos de carga.",
+      "precio": "Pack Litio desde 1.290 €"
+    },
+    {
+      "pieza": "Equipos Victron",
+      "titulo": "El cerebro Victron",
+      "texto": "MultiPlus-II para el 230 V, SmartSolar para las placas, Orion para cargar en marcha y Cerbo GX para verlo todo desde el móvil.",
+      "precio": "Autonomía Total desde 4.490 €"
+    },
+    {
+      "pieza": "Calefacción",
+      "titulo": "Calefacción Webasto",
+      "texto": "Calefacción diésel que tira del depósito del vehículo. Vivienda caliente en minutos y sin bombonas de gas.",
+      "precio": "Instalada desde 1.590 €"
+    },
+    {
+      "pieza": "Agua caliente",
+      "titulo": "Agua caliente Truma",
+      "texto": "Truma Therme o Combi para tener agua caliente en la ducha y en la cocina, estés donde estés.",
+      "precio": "Instalada desde 890 €"
+    },
+    {
+      "pieza": "Claraboya y toldo",
+      "titulo": "Claraboya, toldo y accesorios",
+      "texto": "Claraboyas Dometic, toldos Fiamma y portabicis Thule, montados con sellado profesional para que no entre ni una gota.",
+      "precio": "Montaje desde 149 €"
+    },
+    {
+      "pieza": "Final (vista completa)",
+      "titulo": "Todo conectado, todo explicado",
+      "texto": "Te entregamos la autocaravana probada, con la app Victron configurada en tu móvil y el mantenimiento explicado.",
+      "precio": ""
+    }
+  ]
+}

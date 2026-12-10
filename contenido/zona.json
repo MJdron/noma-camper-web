@@ -1,0 +1,46 @@
+{
+  "titulo": "Desde Puente Genil, para toda Andalucía",
+  "texto": "Estamos en el centro de Andalucía. Muchos clientes nos traen el vehículo desde otras provincias para instalaciones de uno o dos días.",
+  "ciudades": [
+    {
+      "ciudad": "Lucena",
+      "km": 25,
+      "tiempo": "20 min"
+    },
+    {
+      "ciudad": "Antequera",
+      "km": 50,
+      "tiempo": "40 min"
+    },
+    {
+      "ciudad": "Écija",
+      "km": 50,
+      "tiempo": "40 min"
+    },
+    {
+      "ciudad": "Córdoba",
+      "km": 70,
+      "tiempo": "55 min"
+    },
+    {
+      "ciudad": "Málaga",
+      "km": 105,
+      "tiempo": "1 h 10"
+    },
+    {
+      "ciudad": "Sevilla",
+      "km": 135,
+      "tiempo": "1 h 25"
+    },
+    {
+      "ciudad": "Granada",
+      "km": 140,
+      "tiempo": "1 h 35"
+    },
+    {
+      "ciudad": "Jaén",
+      "km": 155,
+      "tiempo": "1 h 45"
+    }
+  ]
+}
